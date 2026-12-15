@@ -1,4052 +1,2822 @@
 [
- {
-  "topic": "계급·소대",
-  "difficulty": "easy",
-  "question": "케로로 소대의 대장은 누구일까요?",
-  "explanation": "케로로는 케로로 소대를 이끄는 대장이에요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "도로로",
-   "케로로",
-   "쿠루루",
-   "기로로"
-  ],
-  "answerIndex": 1,
-  "id": 1
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "easy",
-  "question": "케로로의 계급은?",
-  "explanation": "케로로 군조(軍曹) = 한국어 더빙명 '케로로 중사'.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "병장",
-   "하사",
-   "중사",
-   "상사"
-  ],
-  "answerIndex": 2,
-  "id": 2
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "easy",
-  "question": "타마마의 계급은?",
-  "explanation": "타마마 이등병은 케로로 소대의 막내예요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "이등병",
-   "병장",
-   "상병",
-   "하사"
-  ],
-  "answerIndex": 0,
-  "id": 3
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "easy",
-  "question": "기로로의 계급은?",
-  "explanation": "기로로 하사(ギロロ伍長).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "중위",
-   "상사",
-   "하사",
-   "중사"
-  ],
-  "answerIndex": 2,
-  "id": 4
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "쿠루루의 계급은?",
-  "explanation": "쿠루루 상사(クルル曹長). 원래 소령이었다가 강등됐어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "병장",
-   "중사",
-   "소령",
-   "상사"
-  ],
-  "answerIndex": 3,
-  "id": 5
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "도로로의 계급은?",
-  "explanation": "도로로 병장(ドロロ兵長).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "이등병",
-   "상병",
-   "하사",
-   "병장"
-  ],
-  "answerIndex": 3,
-  "id": 6
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "쿠루루의 원래 계급은 무엇이었을까요?",
-  "explanation": "케론군 일급 기밀을 해킹해 소령에서 상사로 강등됐어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "대위",
-   "소령",
-   "대령",
-   "중위"
-  ],
-  "answerIndex": 1,
-  "id": 7
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "케로로가 한때 진급했던 계급은?",
-  "explanation": "한때 대위로 진급해 케론스타와 케론볼을 받았지만 사고를 쳐 중사로 강등됐어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "중위",
-   "대령",
-   "소령",
-   "대위"
-  ],
-  "answerIndex": 3,
-  "id": 8
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "케로로 소대의 소대원은 모두 몇 명일까요?",
-  "explanation": "케론별은 다섯 명으로 구성된 케로로 소대를 지구에 파견했어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "3명",
-   "7명",
-   "30명",
-   "5명"
-  ],
-  "answerIndex": 3,
-  "id": 9
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "보통 소대는 30~40명인데 케로로 소대는 고작 몇 명?",
-  "explanation": "While most platoons contain thirty or forty soldiers, the Keroro Platoon only has a meager five.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "10명",
-   "5명",
-   "8명",
-   "12명"
-  ],
-  "answerIndex": 1,
-  "id": 10
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "가루루의 계급은?",
-  "explanation": "가루루 중위는 가루루 소대의 대장이에요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "대위",
-   "중위",
-   "소령",
-   "중사"
-  ],
-  "answerIndex": 1,
-  "id": 11
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "타루루의 계급은?",
-  "explanation": "타루루 상병(タルル上等兵).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "상병",
-   "병장",
-   "신병",
-   "이등병"
-  ],
-  "answerIndex": 0,
-  "id": 12
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "조루루의 계급은?",
-  "explanation": "조루루 병장(ゾルル兵長).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "하사",
-   "병장",
-   "신병",
-   "상병"
-  ],
-  "answerIndex": 1,
-  "id": 13
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "토로로의 계급은?",
-  "explanation": "토로로 신병(トロロ新兵).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "신병",
-   "상병",
-   "병장",
-   "이등병"
-  ],
-  "answerIndex": 0,
-  "id": 14
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "푸루루의 직책은?",
-  "explanation": "푸루루 간호장교(プルル看護長).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "통신병",
-   "정비병",
-   "작전참모",
-   "간호장교"
-  ],
-  "answerIndex": 3,
-  "id": 15
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "easy",
-  "question": "케로로 소대의 작전참모는 누구?",
-  "explanation": "쿠루루는 발명품을 만드는 소대의 작전참모예요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "쿠루루",
-   "도로로",
-   "타마마",
-   "기로로"
-  ],
-  "answerIndex": 0,
-  "id": 16
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "easy",
-  "question": "케로로 소대의 막내는?",
-  "explanation": "타마마 이등병이 막내예요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "기로로",
-   "도로로",
-   "쿠루루",
-   "타마마"
-  ],
-  "answerIndex": 3,
-  "id": 17
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "가루루 소대의 대장은?",
-  "explanation": "가루루 중위가 가루루 소대의 대장이에요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "타루루",
-   "가루루",
-   "조루루",
-   "토로로"
-  ],
-  "answerIndex": 1,
-  "id": 18
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "다음 중 가루루 소대원이 아닌 캐릭터는?",
-  "explanation": "가루루 소대: 가루루·타루루·조루루·토로로·푸루루.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "쿠루루",
-   "토로로",
-   "타루루",
-   "조루루"
-  ],
-  "answerIndex": 0,
-  "id": 19
- },
- {
-  "topic": "관계",
-  "difficulty": "easy",
-  "question": "가루루는 누구의 형일까요?",
-  "explanation": "가루루는 기로로의 형이에요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케로로",
-   "기로로",
-   "도로로",
-   "쿠루루"
-  ],
-  "answerIndex": 1,
-  "id": 20
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "타루루가 '스승님'이라고 부르는 캐릭터는?",
-  "explanation": "타루루는 타마마의 후배로 그를 스승님이라 불러요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "기로로",
-   "케로로",
-   "타마마",
-   "가루루"
-  ],
-  "answerIndex": 2,
-  "id": 21
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "조루루가 지구에 온 진짜 목적은?",
-  "explanation": "침략이 아니라 도로로와 결투하기 위해서라고 해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "지구 침략",
-   "도로로와 결투하기 위해",
-   "기로로를 데려가려고",
-   "건프라 수집"
-  ],
-  "answerIndex": 1,
-  "id": 22
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "조루루는 어떤 몸을 가진 케론인일까요?",
-  "explanation": "케론군 의학 기술로 풀메탈 사이보그화됐어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "풀메탈 사이보그",
-   "투명 인간",
-   "거대 로봇",
-   "올챙이"
-  ],
-  "answerIndex": 0,
-  "id": 23
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "토로로가 늘 먹고 있는 것은?",
-  "explanation": "토로로는 늘 인스턴트 식품을 먹고 있어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "스타 후르츠",
-   "주먹밥",
-   "카레",
-   "인스턴트 식품"
-  ],
-  "answerIndex": 3,
-  "id": 24
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "토로로가 바이러스를 심어 폭주시킨 케로로 소대의 기상위성 이름은?",
-  "explanation": "케로로 소대의 기상위성 '깍쟁이'(모티브 쿠루루)에 바이러스를 심었어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "깍쟁이",
-   "칼라박스",
-   "네브라",
-   "케론스타"
-  ],
-  "answerIndex": 0,
-  "id": 25
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "타루루의 필살기는?",
-  "explanation": "두 눈에서 발사하는 빔, 타루루 제노사이드(EX·GX·DX).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "질투옥",
-   "타루루 제노사이드",
-   "타마마 임팩트",
-   "아마겟돈"
-  ],
-  "answerIndex": 1,
-  "id": 26
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "easy",
-  "question": "타마마의 주 필살기는?",
-  "explanation": "주 필살기는 타마마 임팩트, 질투가 심할 땐 질투옥.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케론볼",
-   "아마겟돈",
-   "타마마 임팩트",
-   "제로사이드"
-  ],
-  "answerIndex": 2,
-  "id": 27
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "타마마가 질투심이 높을 때 쓰는 기술은?",
-  "explanation": "질투심이 조금 높을 때는 질투옥을 써요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "타마마 임팩트",
-   "질투옥",
-   "아마겟돈",
-   "케로로 빔"
-  ],
-  "answerIndex": 1,
-  "id": 28
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "타마마 임팩트는 어디에서 발사되는 에너지 빔일까요?",
-  "explanation": "a yellow energy beam from his mouth.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "손",
-   "입",
-   "배꼽",
-   "눈"
-  ],
-  "answerIndex": 1,
-  "id": 29
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "easy",
-  "question": "케로로가 푹 빠진 지구 문물은?",
-  "explanation": "건담 프라모델에 빠져 프라모델 방까지 만들었어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "야구",
-   "라면",
-   "게임기",
-   "건담 프라모델"
-  ],
-  "answerIndex": 3,
-  "id": 30
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "케로로가 좋아하는 과일은?",
-  "explanation": "좋아하는 과일은 스타 후르츠(카람볼라).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "스타 후르츠",
-   "수박",
-   "딸기",
-   "바나나"
-  ],
-  "answerIndex": 0,
-  "id": 31
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "쿠루루가 좋아하는 음식은?",
-  "explanation": "쿠루루는 카레를 좋아해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "카레",
-   "주먹밥",
-   "해삼",
-   "라면"
-  ],
-  "answerIndex": 0,
-  "id": 32
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로가 싫어하는 음식은?",
-  "explanation": "기로로는 해삼을 싫어해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "당근",
-   "고구마",
-   "카레",
-   "해삼"
-  ],
-  "answerIndex": 3,
-  "id": 33
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "기로로가 어렸을 때 좋아했던 것은?",
-  "explanation": "어렸을 때 기차를 좋아했어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "공룡",
-   "기차",
-   "비행기",
-   "로봇"
-  ],
-  "answerIndex": 1,
-  "id": 34
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "쿠루루 특유의 웃음소리는?",
-  "explanation": "오른손으로 입가를 가리고 '끄끄끄~' 하고 웃어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케로케로",
-   "끄끄끄",
-   "하하하",
-   "호호호"
-  ],
-  "answerIndex": 1,
-  "id": 35
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로가 1위를 차지한 대회는?",
-  "explanation": "케론군 사격대회 1위 명사수예요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케론군 사격대회",
-   "요리대회",
-   "어쌔신 대회",
-   "해킹대회"
-  ],
-  "answerIndex": 0,
-  "id": 36
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "도로로는 어쌔신 대회에서 몇 회 연속 우승했을까요?",
-  "explanation": "어쌔신 대회 7회 연속 우승.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "5회",
-   "7회",
-   "3회",
-   "10회"
-  ],
-  "answerIndex": 1,
-  "id": 37
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "도로로가 항상 입을 가리고 있는 이유는?",
-  "explanation": "우주 천식 때문에 항상 입을 가리고 있어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "얼굴 흉터",
-   "우주 천식 때문",
-   "부끄러워서",
-   "닌자 규칙"
-  ],
-  "answerIndex": 1,
-  "id": 38
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "도로로의 원래 이름은?",
-  "explanation": "권설화를 만난 뒤 제로로에서 도로로로 개명했어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "코로로",
-   "제로로",
-   "조루루",
-   "도로로로"
-  ],
-  "answerIndex": 1,
-  "id": 39
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "도로로는 어떤 부대 출신?",
-  "explanation": "케론군 최정예 특수부대 어쌔신 출신.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "작전참모부",
-   "포병부대",
-   "간호부대",
-   "최정예 특수부대 어쌔신"
-  ],
-  "answerIndex": 3,
-  "id": 41
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "케로로·기로로와 케론별에서 함께 지낸 소꿉친구가 아닌 것은?",
-  "explanation": "케로로, 기로로, 푸루루, 도로로는 소꿉친구였어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "푸루루",
-   "도로로",
-   "기로로",
-   "쿠루루"
-  ],
-  "answerIndex": 3,
-  "id": 42
- },
- {
-  "topic": "관계",
-  "difficulty": "easy",
-  "question": "도로로를 구출해 함께 사는 닌자 소녀는?",
-  "explanation": "닌자 마을에서 온 권설화가 도로로와 함께 살아요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "유나라",
-   "리사",
-   "강한별",
-   "권설화"
-  ],
-  "answerIndex": 3,
-  "id": 43
- },
- {
-  "topic": "관계",
-  "difficulty": "easy",
-  "question": "기로로가 반해버린 인물은?",
-  "explanation": "대파 하나로 함정을 다 피한 강한별에게 반했어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "권설화",
-   "푸루루",
-   "강한별",
-   "모아"
-  ],
-  "answerIndex": 2,
-  "id": 44
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "기로로가 강한별(나츠미)의 함정을 피할 때 강한별이 든 물건은?",
-  "explanation": "대파 하나로 함정을 다 피해버렸어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "프라이팬",
-   "대파",
-   "빗자루",
-   "우산"
-  ],
-  "answerIndex": 1,
-  "id": 45
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "쿠루루와 뜻이 통하는 친구는?",
-  "explanation": "사빈과는 뜻이 통하는 친구예요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴 스미스",
-   "우주탐정 556",
-   "사빈",
-   "강우주"
-  ],
-  "answerIndex": 2,
-  "id": 46
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "쿠루루의 약점인 캐릭터는?",
-  "explanation": "성격이 밝은 앙골 모아가 약점이에요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "앙골 모아",
-   "라비",
-   "기로로",
-   "강한별"
-  ],
-  "answerIndex": 0,
-  "id": 47
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "타마마가 질투하는 상대는?",
-  "explanation": "케로로를 아저씨라 부르며 따르는 모아를 질투해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "앙골 모아",
-   "푸루루",
-   "강한별",
-   "권설화"
-  ],
-  "answerIndex": 0,
-  "id": 48
- },
- {
-  "topic": "관계",
-  "difficulty": "easy",
-  "question": "앙골 모아가 케로로를 부르는 호칭은?",
-  "explanation": "모아는 케로로를 '아저씨'라고 불러요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "오빠",
-   "아저씨",
-   "대장님",
-   "선배"
-  ],
-  "answerIndex": 1,
-  "id": 49
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "앙골 모아는 누가 예언한 지구의 파괴자일까요?",
-  "explanation": "노스트라다무스가 예언한 지구의 파괴자.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "갈릴레이",
-   "아인슈타인",
-   "마야인",
-   "노스트라다무스"
-  ],
-  "answerIndex": 3,
-  "id": 50
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "앙골 모아의 주된 무기는?",
-  "explanation": "행성을 파괴하는 종족답게 주된 무기는 아마겟돈.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "대파",
-   "아마겟돈",
-   "케론볼",
-   "타마마 임팩트"
-  ],
-  "answerIndex": 1,
-  "id": 51
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "앙골 모아의 말버릇은?",
-  "explanation": "'말하자면 ○○○○' 식으로 사자성어를 붙여요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "'죄송해요' 남발",
-   "끝에 '케로' 붙이기",
-   "끝에 사자성어 붙이기",
-   "'끄끄끄' 웃기"
-  ],
-  "answerIndex": 2,
-  "id": 52
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "앙골 모아를 구별하는 방법은?",
-  "explanation": "별 모양이 있는 초록색 헤어 밴드를 하고 있어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "별 모양 초록색 헤어밴드",
-   "안경",
-   "노란 모자",
-   "빨간 리본"
-  ],
-  "answerIndex": 0,
-  "id": 53
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "앙골 모아가 카피한 여고생의 이름은?",
-  "explanation": "다해(아사미)라는 여고생 모습을 카피해서 다녀요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "강한별",
-   "권설화",
-   "유나라",
-   "다해"
-  ],
-  "answerIndex": 3,
-  "id": 54
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "앙골 모아의 종족은?",
-  "explanation": "행성을 파괴하고 다니는 앙골족 출신.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케론인",
-   "닌자족",
-   "앙골족",
-   "다크존인"
-  ],
-  "answerIndex": 2,
-  "id": 55
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "easy",
-  "question": "일본 원작 '히나타 나츠미'의 투니버스 더빙 이름은?",
-  "explanation": "히나타 나츠미 = 강한별(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "강한별",
-   "유나라",
-   "권설화",
-   "강우주"
-  ],
-  "answerIndex": 0,
-  "id": 56
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "easy",
-  "question": "일본 원작 '히나타 후유키'의 투니버스 더빙 이름은?",
-  "explanation": "히나타 후유키 = 강우주(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "강우주",
-   "유바우",
-   "사빈",
-   "강한별"
-  ],
-  "answerIndex": 0,
-  "id": 57
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "일본 원작 '히나타 아키'(엄마)의 투니버스 더빙 이름은?",
-  "explanation": "히나타 아키 = 홍미나(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "강한별",
-   "홍미나",
-   "권설화",
-   "백수선"
-  ],
-  "answerIndex": 1,
-  "id": 58
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "easy",
-  "question": "일본 원작 '니시자와 모모카'의 투니버스 더빙 이름은?",
-  "explanation": "니시자와 모모카 = 유나라(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "유나라",
-   "리사",
-   "권설화",
-   "홍미나"
-  ],
-  "answerIndex": 0,
-  "id": 59
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "일본 원작 '아즈마야 코유키'의 투니버스 더빙 이름은?",
-  "explanation": "아즈마야 코유키 = 권설화(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "강한별",
-   "유나라",
-   "권설화",
-   "리사"
-  ],
-  "answerIndex": 2,
-  "id": 60
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "일본 원작 '호조 무츠미(사부로)'의 투니버스 더빙 이름은?",
-  "explanation": "호조 무츠미(구작 애니 사부로) = 사빈(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴 스미스",
-   "바우",
-   "사빈",
-   "우주"
-  ],
-  "answerIndex": 2,
-  "id": 61
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "일본 원작 '니시자와 바이오'(유나라 아빠)의 투니버스 더빙 이름은?",
-  "explanation": "니시자와 바이오 = 유바우(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴 스미스",
-   "유나라",
-   "유바우",
-   "사빈"
-  ],
-  "answerIndex": 2,
-  "id": 62
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "일본 원작 '니시자와 오오카'(유나라 엄마)의 투니버스 더빙 이름은?",
-  "explanation": "니시자와 오오카 = 백수선.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "유나라",
-   "백수선",
-   "홍미나",
-   "권설화"
-  ],
-  "answerIndex": 1,
-  "id": 63
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "일본 원작 집사 '폴 모리야마'의 투니버스 더빙 이름은?",
-  "explanation": "폴 모리야마 = 폴 스미스(투니버스).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴 스미스",
-   "폴 존스",
-   "폴 킴",
-   "폴 리"
-  ],
-  "answerIndex": 0,
-  "id": 64
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "easy",
-  "question": "강한별(나츠미)은 중학교 몇 학년?",
-  "explanation": "강한별은 중학교 2학년.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "2학년",
-   "고1",
-   "3학년",
-   "1학년"
-  ],
-  "answerIndex": 0,
-  "id": 66
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "easy",
-  "question": "강우주(후유키)는 중학교 몇 학년?",
-  "explanation": "강우주는 중학교 1학년.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "초6",
-   "1학년",
-   "3학년",
-   "2학년"
-  ],
-  "answerIndex": 1,
-  "id": 67
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "홍미나(아키)의 직업은?",
-  "explanation": "홀로 만화잡지 편집자 일을 해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "경찰",
-   "간호사",
-   "만화잡지 편집자",
-   "DJ"
-  ],
-  "answerIndex": 2,
-  "id": 68
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "홍미나(아키)가 평소 타고 다니는 것은?",
-  "explanation": "평소 늘 오토바이를 타고 다녀요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "리무진",
-   "자전거",
-   "스쿠터 없이 도보",
-   "오토바이"
-  ],
-  "answerIndex": 3,
-  "id": 69
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "케로로가 홍미나(아키)를 부르는 호칭은?",
-  "explanation": "케로로가 부르는 호칭은 마님.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "장군님",
-   "마님",
-   "엄마",
-   "아주머니"
-  ],
-  "answerIndex": 1,
-  "id": 70
- },
- {
-  "topic": "관계",
-  "difficulty": "hard",
-  "question": "케로로 소대원들이 할머니(히나타 아키나)를 부르는 호칭은?",
-  "explanation": "소대원들이 부르는 호칭은 장군님.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "장군님",
-   "대장님",
-   "마님",
-   "할멈"
-  ],
-  "answerIndex": 0,
-  "id": 71
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "투니버스판에서 케로로가 강한별(나츠미)을 부르는 호칭은?",
-  "explanation": "일본판의 '도노(殿)'를 한국판에서는 '한별 아씨', '우주 도령'처럼 성별·지위에 따라 바꿔 불러요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "대장",
-   "누님",
-   "한별님",
-   "한별 아씨"
-  ],
-  "answerIndex": 3,
-  "id": 72
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "투니버스판에서 케로로가 강우주(후유키)를 부르는 호칭은?",
-  "explanation": "그를 '우주 도령'(투니버스)이라 불러요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "우주 군",
-   "친구",
-   "우주 도령",
-   "우주님"
-  ],
-  "answerIndex": 2,
-  "id": 73
- },
- {
-  "topic": "관계",
-  "difficulty": "easy",
-  "question": "강한별(나츠미)이 짝사랑하는 학교 선배는?",
-  "explanation": "같은 학교 선배 사빈을 짝사랑해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴 스미스",
-   "사빈",
-   "가루루",
-   "우주탐정 556"
-  ],
-  "answerIndex": 1,
-  "id": 74
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "사빈(사부로)의 비밀 정체인 DJ 이름은?",
-  "explanation": "사빈 = 유명 DJ 623. 강한별은 애니에서 이를 몰라요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "777",
-   "623",
-   "우주탐정 556",
-   "DJ 케로"
-  ],
-  "answerIndex": 1,
-  "id": 75
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "숫자 이름으로 불리는 자칭 우주탐정은?",
-  "explanation": "556은 자칭 우주탐정이에요. (투니버스판 본명은 '오오육', 원판 본명 '코고로')",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "623",
-   "556",
-   "폴 스미스",
-   "쿠루루"
-  ],
-  "answerIndex": 1,
-  "id": 76
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "우주탐정 556의 동생이자 조수는?",
-  "explanation": "동생 라비가 조수예요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "라비",
-   "모아",
-   "리사",
-   "푸루루"
-  ],
-  "answerIndex": 0,
-  "id": 77
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "라비가 입버릇처럼 남발하는 말은?",
-  "explanation": "'죄송해요'를 남발해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "말하자면",
-   "죄송해요",
-   "끄끄끄",
-   "게로"
-  ],
-  "answerIndex": 1,
-  "id": 78
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "리사(아리사)가 머리에 이고 다니는 어둠의 정령은?",
-  "explanation": "아버지격인 어둠의 정령 네브라.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "아마겟돈",
-   "케론볼",
-   "깍쟁이",
-   "네브라"
-  ],
-  "answerIndex": 3,
-  "id": 79
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "리사가 자칭하는 직업은?",
-  "explanation": "한국판 회차 제목 '리사의 어둠의 사냥꾼 할로윈 대소동'처럼 '어둠의 사냥꾼'(원판 다크 헌터)이라 자칭해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "우주탐정",
-   "닌자",
-   "DJ",
-   "어둠의 사냥꾼"
-  ],
-  "answerIndex": 3,
-  "id": 80
- },
- {
-  "topic": "관계",
-  "difficulty": "easy",
-  "question": "유나라(모모카)가 좋아하는 사람은?",
-  "explanation": "평범한 여자애로 대해준 강우주에게 반했어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴 스미스",
-   "강우주",
-   "사빈",
-   "케로로"
-  ],
-  "answerIndex": 1,
-  "id": 81
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "유바우(니시자와 바이오)가 따로 지내는 고성은 어느 나라에?",
-  "explanation": "유바우는 스코틀랜드의 고성에서 지내요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "스코틀랜드",
-   "영국 런던",
-   "프랑스",
-   "독일"
-  ],
-  "answerIndex": 0,
-  "id": 82
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "폴 스미스가 유바우(니시자와 바이오)에게 충성을 맹세한 계기는?",
-  "explanation": "격투대회에서 유바우에게 패배한 뒤 충성을 맹세했어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "격투대회에서 패배",
-   "같은 고향이라서",
-   "목숨을 구해줘서",
-   "돈을 빌려줘서"
-  ],
-  "answerIndex": 0,
-  "id": 83
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "권설화(코유키)가 철포환만큼 단단하게 만드는 것은?",
-  "explanation": "주먹밥을 철포환만큼 단단하게 만들어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "떡",
-   "만두",
-   "주먹밥",
-   "케이크"
-  ],
-  "answerIndex": 2,
-  "id": 85
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "easy",
-  "question": "케로로 소대의 고향 행성은?",
-  "explanation": "케론별에서 지구정복을 위해 파견됐어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "다크존",
-   "앙골별",
-   "케론별",
-   "퍼렁별"
-  ],
-  "answerIndex": 2,
-  "id": 86
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "medium",
-  "question": "케로로가 빼앗긴 궁극의 무기는?",
-  "explanation": "불시착 후 케론볼까지 빼앗겼어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "아마겟돈",
-   "케론볼",
-   "네브라",
-   "케론스타"
-  ],
-  "answerIndex": 1,
-  "id": 88
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "hard",
-  "question": "매우 엄선된 대장에게만 지급되는 징표는?",
-  "explanation": "위대한 대장의 징표 케론스타.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케론볼",
-   "루시퍼 스피어",
-   "케론스타",
-   "와카바 마크"
-  ],
-  "answerIndex": 2,
-  "id": 89
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "케로로가 사실상 저지불가가 되는 환경은?",
-  "explanation": "습기 가득한 케론별과 비슷한 환경에선 전투모드로 회귀해요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "우주 공간",
-   "추운 겨울",
-   "건조한 사막",
-   "습기가 가득한 환경"
-  ],
-  "answerIndex": 3,
-  "id": 90
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "케로로의 몸 색깔은?",
-  "explanation": "He has a green body.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "빨간색",
-   "초록색",
-   "파란색",
-   "노란색"
-  ],
-  "answerIndex": 1,
-  "id": 91
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "케로로 모자의 별 색깔은?",
-  "explanation": "yellow headgear with a red star in the middle, symbolizing that he is a leader.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "초록색",
-   "빨간색",
-   "노란색",
-   "흰색"
-  ],
-  "answerIndex": 1,
-  "id": 92
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "쿠루루의 몸 색깔은?",
-  "explanation": "His body is yellow — 별명 'Yellow Devil'.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "빨간색",
-   "보라색",
-   "초록색",
-   "노란색"
-  ],
-  "answerIndex": 3,
-  "id": 93
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로의 몸 색깔은?",
-  "explanation": "His body is dark red, 모자엔 해골.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "파란색",
-   "노란색",
-   "초록색",
-   "짙은 빨간색"
-  ],
-  "answerIndex": 3,
-  "id": 94
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "소대원 중 유일하게 배에 마크가 없는 캐릭터는?",
-  "explanation": "He is the only member of the platoon who doesn't wear a symbol on his belly.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "케로로",
-   "타마마",
-   "쿠루루",
-   "기로로"
-  ],
-  "answerIndex": 3,
-  "id": 95
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "기로로가 올챙이 때 배에 있던 마크는?",
-  "explanation": "when he was a tadpole, he had a skull symbol on his belly.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "해골",
-   "하트",
-   "나선",
-   "별"
-  ],
-  "answerIndex": 0,
-  "id": 96
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "타마마의 몸 색깔은?",
-  "explanation": "Tamama has a dark blue body.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "빨간색",
-   "초록색",
-   "짙은 파란색",
-   "노란색"
-  ],
-  "answerIndex": 2,
-  "id": 97
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "만화판에서 도로로의 몸은 어떻게 칠해져 있을까요?",
-  "explanation": "medium blue (although painted completely black in the manga).",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "회색",
-   "완전히 검은색",
-   "하늘색",
-   "흰색"
-  ],
-  "answerIndex": 1,
-  "id": 99
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "easy",
-  "question": "케로로 원작자는?",
-  "explanation": "원작 요시자키 미네.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "요시자키 미네",
-   "토리야마 아키라",
-   "오다 에이치로",
-   "사토 준이치"
-  ],
-  "answerIndex": 0,
-  "id": 100
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "medium",
-  "question": "원작 만화가 연재된 잡지는?",
-  "explanation": "Monthly Shōnen Ace since April 1999.",
-  "source": "https://en.wikipedia.org/wiki/Sgt._Frog",
-  "options": [
-   "월간 소년 에이스",
-   "주간 소년 점프",
-   "월간 선데이",
-   "코로코로 코믹"
-  ],
-  "answerIndex": 0,
-  "id": 101
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "medium",
-  "question": "원작 만화 연재 시작 시기는?",
-  "explanation": "Serialized since April 1999.",
-  "source": "https://en.wikipedia.org/wiki/Sgt._Frog",
-  "options": [
-   "2004년 4월",
-   "2001년 7월",
-   "1999년 4월",
-   "1995년 1월"
-  ],
-  "answerIndex": 2,
-  "id": 102
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "medium",
-  "question": "원작 만화의 출판사는?",
-  "explanation": "Kadokawa Shoten.",
-  "source": "https://en.wikipedia.org/wiki/Sgt._Frog",
-  "options": [
-   "슈에이샤",
-   "고단샤",
-   "카도카와 쇼텐",
-   "쇼가쿠칸"
-  ],
-  "answerIndex": 2,
-  "id": 103
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "easy",
-  "question": "TV 애니메이션 제작사(스튜디오)는?",
-  "explanation": "애니메이션 제작 선라이즈.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "지브리",
-   "교토 애니메이션",
-   "토에이",
-   "선라이즈"
-  ],
-  "answerIndex": 3,
-  "id": 104
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "medium",
-  "question": "일본에서 방영한 방송사는?",
-  "explanation": "TV 도쿄에서 방영.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "TV 도쿄",
-   "NHK",
-   "후지TV",
-   "니혼TV"
-  ],
-  "answerIndex": 0,
-  "id": 105
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "medium",
-  "question": "일본 첫 방영일은?",
-  "explanation": "2004년 4월 3일 ~ 2011년 4월 3일.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "2005년 9월 12일",
-   "1999년 4월 1일",
-   "2004년 4월 3일",
-   "2006년 3월 31일"
-  ],
-  "answerIndex": 2,
-  "id": 106
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "medium",
-  "question": "1기 TV 애니메이션의 총 화수는?",
-  "explanation": "화수 358화.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "358화",
-   "205화",
-   "500화",
-   "103화"
-  ],
-  "answerIndex": 0,
-  "id": 107
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "easy",
-  "question": "한국에서 처음 방영한 채널은?",
-  "explanation": "투니버스에서 2005년 9월 12일 방영 시작.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "재능TV",
-   "애니맥스",
-   "KBS 키즈",
-   "투니버스"
-  ],
-  "answerIndex": 3,
-  "id": 108
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "투니버스 한국 첫 방영일은?",
-  "explanation": "2005년 9월 12일부터 방영.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "2005년 9월 12일",
-   "2004년 4월 3일",
-   "2006년 1월 1일",
-   "2005년 3월 26일"
-  ],
-  "answerIndex": 0,
-  "id": 109
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "TV 애니메이션은 TV 도쿄 개국 몇 주년 기념 작품?",
-  "explanation": "TV 도쿄 개국 40주년 기념 작품.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "30주년",
-   "20주년",
-   "40주년",
-   "50주년"
-  ],
-  "answerIndex": 2,
-  "id": 110
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "1~103화 총감독은?",
-  "explanation": "총감독 사토 준이치(1~103화).",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "콘도 노부히로",
-   "스즈키 사에코",
-   "사토 준이치",
-   "요시자키 미네"
-  ],
-  "answerIndex": 2,
-  "id": 111
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "TV 애니메이션 음악 담당은?",
-  "explanation": "음악 스즈키 사에코.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "가게야마 히로노부",
-   "사와다 간",
-   "스즈키 사에코",
-   "고무로 데쓰야"
-  ],
-  "answerIndex": 2,
-  "id": 112
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "2008년 5월 구름인터렉티브가 서비스한 3D 대전액션게임은?",
-  "explanation": "《개구리 중사 케로로 파이터》.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "개구리 중사 케로로 파이터",
-   "케로로 RPG",
-   "케로로 퍼즐",
-   "케로로 카트"
-  ],
-  "answerIndex": 0,
-  "id": 116
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "원작자 요시자키 미네가 컨셉 디자이너를 맡은 다른 프랜차이즈는?",
-  "explanation": "concept designer of the Kemono Friends franchise.",
-  "source": "https://en.wikipedia.org/wiki/Sgt._Frog",
-  "options": [
-   "디지몬",
-   "케모노 프렌즈",
-   "요괴워치",
-   "포켓몬"
-  ],
-  "answerIndex": 1,
-  "id": 117
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "북미에서 원작 만화를 처음 출간한 회사는?",
-  "explanation": "Tokyopop from March 9, 2004, to May 10, 2011.",
-  "source": "https://en.wikipedia.org/wiki/Sgt._Frog",
-  "options": [
-   "Viz Media",
-   "Funimation",
-   "Yen Press",
-   "Tokyopop"
-  ],
-  "answerIndex": 3,
-  "id": 118
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "Funimation 영어 더빙판은 몇 화?",
-  "explanation": "a second 78-episode English dubbed version.",
-  "source": "https://en.wikipedia.org/wiki/Sgt._Frog",
-  "options": [
-   "103화",
-   "51화",
-   "358화",
-   "78화"
-  ],
-  "answerIndex": 3,
-  "id": 119
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "2019년 성우진 다수를 교체해 재더빙 방영한 채널은?",
-  "explanation": "2019년 6월 7일 카툰네트워크 재더빙판.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "KBS 키즈",
-   "재능TV",
-   "투니버스",
-   "카툰네트워크"
-  ],
-  "answerIndex": 3,
-  "id": 120
- },
- {
-  "topic": "주제가",
-  "difficulty": "medium",
-  "question": "1기 오프닝 곡은? (일본판 곡명 번역)",
-  "explanation": "1기 오프닝 '케롯! 행진곡'.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "전국무책임시대",
-   "You-You-You",
-   "귀찮아 별 행진곡",
-   "케롯! 행진곡"
-  ],
-  "answerIndex": 3,
-  "id": 121
- },
- {
-  "topic": "주제가",
-  "difficulty": "medium",
-  "question": "1기 첫 엔딩 곡은? (일본판 곡명 번역)",
-  "explanation": "(1기) '파마머리 중사'(アフロ軍曹), 노래 댄스☆맨.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "파마머리 중사",
-   "마음의 문제",
-   "지구침략타령",
-   "멋대로 침략자"
-  ],
-  "answerIndex": 0,
-  "id": 122
- },
- {
-  "topic": "주제가",
-  "difficulty": "hard",
-  "question": "5기 오프닝 '헬로 다윈!'을 부른 그룹은? (일본판 곡명 번역)",
-  "explanation": "노래 잼 프로젝트, 란티스.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "폴리식스",
-   "가가가SP",
-   "잼 프로젝트",
-   "NON STYLE"
-  ],
-  "answerIndex": 2,
-  "id": 123
- },
- {
-  "topic": "주제가",
-  "difficulty": "hard",
-  "question": "7기 오프닝 곡은? (일본판 곡명 번역)",
-  "explanation": "(7기) 귀찮아 별 행진곡, 노래 케로로 소대.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "정말 멋진 토요일",
-   "인생 펴는 길",
-   "귀찮아 별 행진곡",
-   "케롯! 행진곡"
-  ],
-  "answerIndex": 2,
-  "id": 124
- },
- {
-  "topic": "주제가",
-  "difficulty": "hard",
-  "question": "3기 오프닝 '인생 펴는 길'의 작곡가는? (일본판 곡명 번역)",
-  "explanation": "작곡·편곡 고무로 데쓰야.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "스즈키 사에코",
-   "가게야마 히로노부",
-   "고무로 데쓰야",
-   "사와다 간"
-  ],
-  "answerIndex": 2,
-  "id": 125
- },
- {
-  "topic": "성우",
-  "difficulty": "medium",
-  "question": "한국판 케로로 성우는?",
-  "explanation": "양정화 : 케로로.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "이용신",
-   "양정화",
-   "정미숙",
-   "시영준"
-  ],
-  "answerIndex": 1,
-  "id": 126
- },
- {
-  "topic": "성우",
-  "difficulty": "hard",
-  "question": "한국판 기로로 성우는?",
-  "explanation": "시영준 : 기로로.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "양정화",
-   "신용우",
-   "시영준",
-   "강수진"
-  ],
-  "answerIndex": 2,
-  "id": 127
- },
- {
-  "topic": "성우",
-  "difficulty": "hard",
-  "question": "한국판 앙골 모아 성우(초기)는?",
-  "explanation": "이용신, 박지윤 : 앙골 모아.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "이미자",
-   "이용신",
-   "김보영",
-   "정미숙"
-  ],
-  "answerIndex": 1,
-  "id": 128
- },
- {
-  "topic": "성우",
-  "difficulty": "hard",
-  "question": "일본판 쿠루루 성우는?",
-  "explanation": "쿠루루 - 코야스 타케히토.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "나카타 죠지",
-   "코야스 타케히토",
-   "오오츠카 아키오",
-   "쿠사오 타케시"
-  ],
-  "answerIndex": 1,
-  "id": 129
- },
- {
-  "topic": "성우",
-  "difficulty": "hard",
-  "question": "일본판 케로로 성우는?",
-  "explanation": "케로로 - 와타나베 쿠미코.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "와타나베 쿠미코",
-   "노토 마미코",
-   "고자쿠라 에쓰코",
-   "사이토 치와"
-  ],
-  "answerIndex": 0,
-  "id": 130
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "타마마가 지구 생활을 배운 집은?",
-  "explanation": "유나라네 집에서 배워서 모든 집이 대저택인 줄 알았어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "사빈의 집",
-   "권설화의 오두막",
-   "유나라네 집",
-   "우주네 집"
-  ],
-  "answerIndex": 2,
-  "id": 131
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "easy",
-  "question": "강우주·강한별 남매의 엄마가 케로로를 어떻게 여겼을까요?",
-  "explanation": "우주개구리 케로로를 귀여운 애완동물로 여기고 받아줬어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "손님",
-   "침략자",
-   "귀여운 애완동물",
-   "적"
-  ],
-  "answerIndex": 2,
-  "id": 132
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "푸루루가 '아주머니'라는 말에 트라우마가 생긴 이유는?",
-  "explanation": "인간 나이로 환산하면 마흔이 넘어요.",
-  "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "인간 나이로 마흔이 넘어서",
-   "원래 남자라서",
-   "키가 작아서",
-   "목소리가 낮아서"
-  ],
-  "answerIndex": 0,
-  "id": 133
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "원작자가 처음에 생각했던 케로로의 나이는? (나중에 철회)",
-  "explanation": "요시자키 미네는 처음에 케로로가 40살이라고 생각했다가 철회했어요.",
-  "source": "https://keroro.fandom.com/wiki/Keroro",
-  "options": [
-   "20살",
-   "10살",
-   "40살",
-   "100살"
-  ],
-  "answerIndex": 2,
-  "id": 134
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "케로로가 10년 동안 면도를 안 하면 생기는 것은?",
-  "explanation": "234화 B파트: 10년 뒤 하얀 수염이 자라요.",
-  "source": "https://keroro.fandom.com/wiki/Keroro",
-  "options": [
-   "대머리",
-   "초록 수염",
-   "뿔",
-   "하얀 수염"
-  ],
-  "answerIndex": 3,
-  "id": 135
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "케로로의 체지방률은?",
-  "explanation": "혈액형 O형, 체지방률 30%.",
-  "source": "https://keroro.fandom.com/wiki/Keroro",
-  "options": [
-   "50%",
-   "30%",
-   "10%",
-   "5%"
-  ],
-  "answerIndex": 1,
-  "id": 138
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "만화에서 케로로가 즐겨 쓰는 컴퓨터는?",
-  "explanation": "케로로는 Mac 컴퓨터를 좋아해요.",
-  "source": "https://keroro.fandom.com/wiki/Keroro",
-  "options": [
-   "게임보이",
-   "슈퍼컴퓨터",
-   "Mac(맥)",
-   "윈도우 PC"
-  ],
-  "answerIndex": 2,
-  "id": 139
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "2화에서 케로로가 보여준 특기는?",
-  "explanation": "완벽한 공 모양으로 말려 빠르게 굴러요(2화).",
-  "source": "https://keroro.fandom.com/wiki/Keroro",
-  "options": [
-   "분신술",
-   "순간이동",
-   "투명화",
-   "공처럼 몸을 말아 고속 이동"
-  ],
-  "answerIndex": 3,
-  "id": 145
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "기로로가 89화에서 몇 명으로 분열했을까요?",
-  "explanation": "89화에서 7명으로 분열했고 군인다운 건 한 명뿐이었어요.",
-  "source": "https://keroro.fandom.com/wiki/Giroro",
-  "options": [
-   "10명",
-   "5명",
-   "7명",
-   "3명"
-  ],
-  "answerIndex": 2,
-  "id": 146
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "기로로의 첫 키스 상대는? (265화)",
-  "explanation": "265화에서 사빈과 첫 키스.",
-  "source": "https://keroro.fandom.com/wiki/Giroro",
-  "options": [
-   "강한별",
-   "푸루루",
-   "사빈",
-   "케로로"
-  ],
-  "answerIndex": 2,
-  "id": 147
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로가 어릴 때부터 싫어하는 벌레는?",
-  "explanation": "어릴 때부터 바퀴벌레를 싫어해요(애니에선 'G').",
-  "source": "https://keroro.fandom.com/wiki/Giroro",
-  "options": [
-   "모기",
-   "파리",
-   "거미",
-   "바퀴벌레"
-  ],
-  "answerIndex": 3,
-  "id": 148
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로가 잘 키우고 잘 굽는 작물은?",
-  "explanation": "고구마 농사 달인(131화).",
-  "source": "https://keroro.fandom.com/wiki/Giroro",
-  "options": [
-   "고구마",
-   "당근",
-   "감자",
-   "옥수수"
-  ],
-  "answerIndex": 0,
-  "id": 150
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "원작 만화에 따른 기로로의 몸무게는?",
-  "explanation": "만화 기준 55.5cm, 5.555kg.",
-  "source": "https://keroro.fandom.com/wiki/Giroro",
-  "options": [
-   "5.555kg",
-   "55.5kg",
-   "7kg",
-   "3.3kg"
-  ],
-  "answerIndex": 0,
-  "id": 154
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "기로로 아프로 머리의 색은?",
-  "explanation": "기로로의 아프로는 금발이에요.",
-  "source": "https://keroro.fandom.com/wiki/Giroro",
-  "options": [
-   "빨간색",
-   "금발",
-   "갈색",
-   "검은색"
-  ],
-  "answerIndex": 1,
-  "id": 155
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "원작자 초기 설정에서 타마마 모자 색은?",
-  "explanation": "원래 노란색이 아니라 분홍색이었어요.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "초록색",
-   "빨간색",
-   "하얀색",
-   "분홍색"
-  ],
-  "answerIndex": 3,
-  "id": 156
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "타마마의 추정 나이는?",
-  "explanation": "3000살 이상으로 추정돼요.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "30살",
-   "3000살 이상",
-   "1만 살",
-   "300살"
-  ],
-  "answerIndex": 1,
-  "id": 157
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "10년 뒤의 타마마에게 남아 있는 것은?",
-  "explanation": "234화 B: 10년 뒤에도 꼬리가 남아 있어요.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "뿔",
-   "꼬리",
-   "올챙이 얼굴 없음",
-   "날개"
-  ],
-  "answerIndex": 1,
-  "id": 158
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "타마마가 카메오로 나온 다른 애니메이션은?",
-  "explanation": "츠카사 휴대폰 키홀더로 등장해요.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "나루토",
-   "케이온!",
-   "원피스",
-   "러키☆스타"
-  ],
-  "answerIndex": 3,
-  "id": 159
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "타마마가 강해질 때 닮는 '북두의 권' 캐릭터는?",
-  "explanation": "근육이 커져 켄시로처럼 보여요.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "켄시로",
-   "라오우",
-   "루피",
-   "손오공"
-  ],
-  "answerIndex": 0,
-  "id": 160
- },
- {
-  "topic": "관계",
-  "difficulty": "hard",
-  "question": "카라라가 처음 반한 케로로 소대원은?",
-  "explanation": "Tamama is the first member Karara falls in love with.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "타마마",
-   "케로로",
-   "기로로",
-   "쿠루루"
-  ],
-  "answerIndex": 0,
-  "id": 161
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "타마마의 방귀는 평균 케론인보다 몇 배 독할까요? (애니 2화)",
-  "explanation": "애니 2화에서 5배라고 해요.",
-  "source": "https://keroro.fandom.com/wiki/Tamama",
-  "options": [
-   "10배",
-   "2배",
-   "100배",
-   "5배"
-  ],
-  "answerIndex": 3,
-  "id": 162
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "쿠루루가 카레 말고 관심을 보인 음식은?",
-  "explanation": "Salmon에도 관심을 보여요.",
-  "source": "https://keroro.fandom.com/wiki/Kururu",
-  "options": [
-   "고구마",
-   "낫토",
-   "해삼",
-   "연어"
-  ],
-  "answerIndex": 3,
-  "id": 164
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "쿠루루가 연주할 수 있는 악기는?",
-  "explanation": "He can play the recorder.",
-  "source": "https://keroro.fandom.com/wiki/Kururu",
-  "options": [
-   "리코더",
-   "기타",
-   "피아노",
-   "드럼"
-  ],
-  "answerIndex": 0,
-  "id": 165
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "쿠루루가 즐겨 듣는 노래는?",
-  "explanation": "The Idol Master 노래와 CD를 갖고 있어요.",
-  "source": "https://keroro.fandom.com/wiki/Kururu",
-  "options": [
-   "건담 OST",
-   "트로트",
-   "아이돌마스터",
-   "록"
-  ],
-  "answerIndex": 2,
-  "id": 167
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "쿠루루 성우 코야스 타케히토가 맡은 죠죠의 기묘한 모험 캐릭터는?",
-  "explanation": "2012 애니 죠죠에서 DIO.",
-  "source": "https://keroro.fandom.com/wiki/Kururu",
-  "options": [
-   "죠타로",
-   "카즈",
-   "디오 브란도",
-   "요시카게"
-  ],
-  "answerIndex": 2,
-  "id": 168
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "쿠루루가 몸이 노래진 계기는? (쇼트 무비)",
-  "explanation": "Secret of the Kero Ball에서 거대한 카레 접시에 빠져 노래졌어요.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "햇볕에 타서",
-   "병에 걸려서",
-   "거대한 카레 접시에 빠져서",
-   "페인트를 뒤집어써서"
-  ],
-  "answerIndex": 2,
-  "id": 169
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "도로로라는 닌자 이름이 참고했을 수 있는 작품의 작가는?",
-  "explanation": "데즈카 오사무의 1960년대 작품 '도로로'.",
-  "source": "https://keroro.fandom.com/wiki/Dororo",
-  "options": [
-   "오다 에이치로",
-   "토리야마 아키라",
-   "후지코 F 후지오",
-   "데즈카 오사무"
-  ],
-  "answerIndex": 3,
-  "id": 171
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "2024년 도로로가 콜라보한 산리오 캐릭터는?",
-  "explanation": "2024 한교동, 2025 턱시도샘.",
-  "source": "https://keroro.fandom.com/wiki/Dororo",
-  "options": [
-   "한교동",
-   "헬로키티",
-   "시나모롤",
-   "폼폼푸린"
-  ],
-  "answerIndex": 0,
-  "id": 172
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "도로로가 즐겨 마시는 것으로 자주 그려지는 음료는?",
-  "explanation": "무릎 꿇고 녹차를 마시는 모습이 자주 나와요.",
-  "source": "https://keroro.fandom.com/wiki/Dororo",
-  "options": [
-   "녹차",
-   "커피",
-   "우유",
-   "콜라"
-  ],
-  "answerIndex": 0,
-  "id": 173
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "도로로의 일본 성우가 주인공을 맡은 농구 애니메이션은?",
-  "explanation": "쿠사오 타케시 = 강백호(사쿠라기) 성우.",
-  "source": "https://keroro.fandom.com/wiki/Dororo",
-  "options": [
-   "슬램덩크",
-   "하이큐",
-   "쿠로코의 농구",
-   "테니스의 왕자"
-  ],
-  "answerIndex": 0,
-  "id": 174
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "318화에서 도로로가 마스크를 벗었을 때 결과는?",
-  "explanation": "벗었지만 아무도 보지 못해 미스터리로 남았어요.",
-  "source": "https://keroro.fandom.com/wiki/Dororo",
-  "options": [
-   "잘생겨서 인기",
-   "케로로와 똑같았다",
-   "아무도 얼굴을 못 봤다",
-   "모두 기절했다"
-  ],
-  "answerIndex": 2,
-  "id": 175
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "애니에서 강우주(후유키)가 케론볼을 보관하는 곳은?",
-  "explanation": "강우주는 케론볼을 서랍에 보관해요.",
-  "source": "https://keroro.fandom.com/wiki/Fuyuki_Hinata",
-  "options": [
-   "냉장고",
-   "정원",
-   "서랍",
-   "금고"
-  ],
-  "answerIndex": 2,
-  "id": 177
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "324화 침략 성공률 테스트에서 강우주(후유키)의 점수는?",
-  "explanation": "강우주 100%, 강한별 75%.",
-  "source": "https://keroro.fandom.com/wiki/Fuyuki_Hinata",
-  "options": [
-   "100%",
-   "50%",
-   "10%",
-   "75%"
-  ],
-  "answerIndex": 0,
-  "id": 178
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "강우주(후유키)의 일본 성우는 몇 화부터 쿠와시마 호코로 바뀌었을까요?",
-  "explanation": "232화부터 교체.",
-  "source": "https://keroro.fandom.com/wiki/Fuyuki_Hinata",
-  "options": [
-   "200화",
-   "104화",
-   "300화",
-   "232화"
-  ],
-  "answerIndex": 3,
-  "id": 179
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "강우주(후유키)가 밤늦게까지 하는 게임기는?",
-  "explanation": "Nintendo DS.",
-  "source": "https://keroro.fandom.com/wiki/Fuyuki_Hinata",
-  "options": [
-   "닌텐도 DS",
-   "PSP",
-   "플레이스테이션",
-   "게임보이"
-  ],
-  "answerIndex": 0,
-  "id": 180
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "강한별(나츠미)의 별자리는?",
-  "explanation": "Sagittarius.",
-  "source": "https://keroro.fandom.com/wiki/Natsumi_Hinata",
-  "options": [
-   "전갈자리",
-   "사수자리",
-   "양자리",
-   "처녀자리"
-  ],
-  "answerIndex": 1,
-  "id": 181
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "강한별(나츠미)의 전투력은?",
-  "explanation": "Natsumi's combat power is over 400.",
-  "source": "https://keroro.fandom.com/wiki/Natsumi_Hinata",
-  "options": [
-   "400 이상",
-   "100",
-   "53만",
-   "9000"
-  ],
-  "answerIndex": 0,
-  "id": 182
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "2026 리메이크에서 원작 강한별(나츠미) 성우 사이토 치와가 맡은 역은?",
-  "explanation": "엄마 홍미나 역을 맡았어요.",
-  "source": "https://keroro.fandom.com/wiki/Natsumi_Hinata",
-  "options": [
-   "권설화",
-   "모아",
-   "강한별",
-   "홍미나(엄마)"
-  ],
-  "answerIndex": 3,
-  "id": 184
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "유나라(모모카)와 강우주(후유키)가 둘이서만 활동하는 미리내 중학교(킷쇼학원) 동아리는?",
-  "explanation": "오컬트 동아리(원작 만화에서는 만화부). 투니버스판 학교 이름은 미리내 중학교.",
-  "source": "https://keroro.fandom.com/wiki/Momoka_Nishizawa",
-  "options": [
-   "만화부",
-   "축구부",
-   "방송부",
-   "오컬트 동아리"
-  ],
-  "answerIndex": 3,
-  "id": 185
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "유나라(모모카)의 혈액형은?",
-  "explanation": "Momoka's blood type is A.",
-  "source": "https://keroro.fandom.com/wiki/Momoka_Nishizawa",
-  "options": [
-   "O형",
-   "A형",
-   "AB형",
-   "B형"
-  ],
-  "answerIndex": 1,
-  "id": 186
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "유나라(모모카)가 유창하게 하는 언어가 아닌 것은?",
-  "explanation": "일본어·프랑스어·영어.",
-  "source": "https://keroro.fandom.com/wiki/Momoka_Nishizawa",
-  "options": [
-   "일본어",
-   "프랑스어",
-   "영어",
-   "중국어"
-  ],
-  "answerIndex": 3,
-  "id": 188
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "74화에서 모아가 운세를 보려고 파괴한 행성 수는?",
-  "explanation": "hundred planets only for fortune reading.",
-  "source": "https://keroro.fandom.com/wiki/Angol_Mois",
-  "options": [
-   "수백 개",
-   "1개",
-   "10개",
-   "3개"
-  ],
-  "answerIndex": 0,
-  "id": 192
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "가루루 성우 오오츠카 아키오가 연기한 건담 0083 캐릭터는?",
-  "explanation": "Anavel Gato.",
-  "source": "https://keroro.fandom.com/wiki/Garuru",
-  "options": [
-   "샤아",
-   "아무로",
-   "아나벨 가토",
-   "카미유"
-  ],
-  "answerIndex": 2,
-  "id": 193
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "어린 가루루가 차고 있던, 훗날 기로로가 물려받은 것은?",
-  "explanation": "가문의 가보 같은 벨트를 기로로가 물려받아요.",
-  "source": "https://keroro.fandom.com/wiki/Garuru",
-  "options": [
-   "벨트",
-   "총",
-   "모자",
-   "헤드폰"
-  ],
-  "answerIndex": 0,
-  "id": 194
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "hard",
-  "question": "케론군에서 그룹 계급을 정하는 기준은? (107화)",
-  "explanation": "Group Rankings are determined by the number of soldiers per group.",
-  "source": "https://keroro.fandom.com/wiki/Keron_Army",
-  "options": [
-   "대장의 나이",
-   "그룹당 병사 수",
-   "침략 성공 횟수",
-   "무기 개수"
-  ],
-  "answerIndex": 1,
-  "id": 195
- },
- {
-  "topic": "악당·적",
-  "difficulty": "medium",
-  "question": "케론인의 숙적으로 불리는 코브라 모습의 종족은?",
-  "explanation": "바이퍼는 케론인의 숙적인 코브라 모습의 종족이에요.",
-  "source": "https://keroro.fandom.com/wiki/Viper",
-  "options": [
-   "앙골족",
-   "슈라라 군단",
-   "바이퍼",
-   "네브라"
-  ],
-  "answerIndex": 2,
-  "id": 196
- },
- {
-  "topic": "악당·적",
-  "difficulty": "hard",
-  "question": "바이퍼의 모티브가 된 작품은?",
-  "explanation": "Cobra the Space Pirate.",
-  "source": "https://keroro.fandom.com/wiki/Viper",
-  "options": [
-   "울트라맨",
-   "스페이스 코브라",
-   "건담",
-   "드래곤볼"
-  ],
-  "answerIndex": 1,
-  "id": 197
- },
- {
-  "topic": "악당·적",
-  "difficulty": "hard",
-  "question": "343화에서 밝혀진 바이퍼의 식성은?",
-  "explanation": "현실의 코브라가 개구리를 먹듯.",
-  "source": "https://keroro.fandom.com/wiki/Viper",
-  "options": [
-   "돌을 먹는다",
-   "케론인을 먹는다",
-   "카레를 먹는다",
-   "풀만 먹는다"
-  ],
-  "answerIndex": 1,
-  "id": 199
- },
- {
-  "topic": "무기·아이템",
-  "difficulty": "medium",
-  "question": "케론볼은 원래 누구에게 지급되는 무기일까요?",
-  "explanation": "설계도는 일급비밀, 소대장에게 지급돼요.",
-  "source": "https://keroro.fandom.com/wiki/Kero_Ball",
-  "options": [
-   "간호장교",
-   "작전참모",
-   "각 소대의 대장",
-   "모든 병사"
-  ],
-  "answerIndex": 2,
-  "id": 204
- },
- {
-  "topic": "무기·아이템",
-  "difficulty": "medium",
-  "question": "케론볼 꼭대기 안테나 끝 모양은?",
-  "explanation": "antenna with a red circular tip.",
-  "source": "https://keroro.fandom.com/wiki/Kero_Ball",
-  "options": [
-   "해골",
-   "하트",
-   "빨간 동그라미",
-   "노란 별"
-  ],
-  "answerIndex": 2,
-  "id": 205
- },
- {
-  "topic": "악당·적",
-  "difficulty": "hard",
-  "question": "슈라라 군단은 대장 포함 몇 명?",
-  "explanation": "슈라라 + 부하 9명.",
-  "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
-  "options": [
-   "5명",
-   "12명",
-   "10명",
-   "7명"
-  ],
-  "answerIndex": 2,
-  "id": 210
- },
- {
-  "topic": "극장판",
-  "difficulty": "medium",
-  "question": "케론군 최강의 파괴병기로 불리는 극장판 1편 캐릭터는?",
-  "explanation": "첫 극장판(2006)에 등장한 케론군 최종병기 키루루예요. (3기 26화 '키루루는 파멸의 사자 입니다'에도 등장)",
-  "source": "https://keroro.fandom.com/wiki/Kiruru",
-  "options": [
-   "바이퍼",
-   "슈라라",
-   "네브라",
-   "키루루"
-  ],
-  "answerIndex": 3,
-  "id": 211
- },
- {
-  "topic": "극장판",
-  "difficulty": "hard",
-  "question": "키루루 이마의 X 마크 색은?",
-  "explanation": "이마 초록 X, 배 빨간 X.",
-  "source": "https://keroro.fandom.com/wiki/Kiruru",
-  "options": [
-   "노란색",
-   "초록색",
-   "파란색",
-   "빨간색"
-  ],
-  "answerIndex": 1,
-  "id": 212
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "리사의 실제 나이는?",
-  "explanation": "겉모습 12~14세, 실제 300살 이상.",
-  "source": "https://keroro.fandom.com/wiki/Alisa_Southerncross",
-  "options": [
-   "300살 이상",
-   "13살",
-   "30살",
-   "3000살"
-  ],
-  "answerIndex": 0,
-  "id": 214
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "애니에서 리사의 정체는?",
-  "explanation": "species: Doll (anime).",
-  "source": "https://keroro.fandom.com/wiki/Alisa_Southerncross",
-  "options": [
-   "유령",
-   "뱀파이어",
-   "케론인",
-   "인형"
-  ],
-  "answerIndex": 3,
-  "id": 215
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "푸루루가 차를 자주 마시는 이유는?",
-  "explanation": "차가 젊어 보이게 한다는 소문.",
-  "source": "https://keroro.fandom.com/wiki/Pururu",
-  "options": [
-   "도로로 따라해서",
-   "카페인 중독",
-   "젊어 보인다는 소문 때문",
-   "약이라서"
-  ],
-  "answerIndex": 2,
-  "id": 217
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "어린 시절 푸루루 모자에 달려 있던 것은?",
-  "explanation": "cap was flat and had a flower on it.",
-  "source": "https://keroro.fandom.com/wiki/Pururu",
-  "options": [
-   "리본",
-   "별",
-   "꽃",
-   "해골"
-  ],
-  "answerIndex": 2,
-  "id": 218
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "토로로의 몸 색은?",
-  "explanation": "salmon-colored tadpole.",
-  "source": "https://keroro.fandom.com/wiki/Tororo",
-  "options": [
-   "보라색",
-   "초록색",
-   "연어색(살구색)",
-   "노란색"
-  ],
-  "answerIndex": 2,
-  "id": 220
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "토로로의 웃음소리는?",
-  "explanation": "쿠루루와 비슷한 계통의 '푸푸푸~' 웃음이에요.",
-  "source": "https://keroro.fandom.com/wiki/Tororo",
-  "options": [
-   "가라가라",
-   "끄끄끄",
-   "하하하",
-   "푸푸푸"
-  ],
-  "answerIndex": 3,
-  "id": 221
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "토로로의 '눈'의 정체는?",
-  "explanation": "103화에서 안경이 깨져요.",
-  "source": "https://keroro.fandom.com/wiki/Tororo",
-  "options": [
-   "안경",
-   "렌즈 카메라",
-   "진짜 눈",
-   "고글형 로봇"
-  ],
-  "answerIndex": 0,
-  "id": 222
- },
- {
-  "topic": "관계",
-  "difficulty": "hard",
-  "question": "어린 시절 조루루가 친구가 되려 했던 케론인은?",
-  "explanation": "그 순간 제로로는 케로로와 친구가 됐어요.",
-  "source": "https://keroro.fandom.com/wiki/Zoruru",
-  "options": [
-   "케로로",
-   "쿠루루",
-   "제로로(도로로)",
-   "기로로"
-  ],
-  "answerIndex": 2,
-  "id": 223
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "조루루와 도로로가 함께 속했던 암살 부대는?",
-  "explanation": "도로로는 흡혈부대 X-1에 배속되어 그곳에서 조루루를 만났어요.",
-  "source": "https://keroro.fandom.com/wiki/Zoruru",
-  "options": [
-   "가루루 소대",
-   "슈라라 군단",
-   "케로로 소대",
-   "흡혈부대 X-1"
-  ],
-  "answerIndex": 3,
-  "id": 224
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "조루루가 도로로와 정식 대결한 애니 화수는?",
-  "explanation": "만화 17권, 애니 336화.",
-  "source": "https://keroro.fandom.com/wiki/Zoruru",
-  "options": [
-   "130화",
-   "336화",
-   "296화",
-   "103화"
-  ],
-  "answerIndex": 1,
-  "id": 225
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "타루루 제노사이드 빔의 색은?",
-  "explanation": "light blue beams from his eyes.",
-  "source": "https://keroro.fandom.com/wiki/Taruru",
-  "options": [
-   "빨간색",
-   "보라색",
-   "하늘색",
-   "노란색"
-  ],
-  "answerIndex": 2,
-  "id": 226
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "권설화(코유키)의 혈액형은?",
-  "explanation": "Koyuki's blood type is B.",
-  "source": "https://keroro.fandom.com/wiki/Koyuki_Azumaya",
-  "options": [
-   "O형",
-   "B형",
-   "AB형",
-   "A형"
-  ],
-  "answerIndex": 1,
-  "id": 227
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "권설화(코유키)가 처음 피자를 먹은 화는?",
-  "explanation": "episode 317.",
-  "source": "https://keroro.fandom.com/wiki/Koyuki_Azumaya",
-  "options": [
-   "100화",
-   "200화",
-   "317화",
-   "1화"
-  ],
-  "answerIndex": 2,
-  "id": 229
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "사빈(사부로)이 처음 TV에 나온 작품은?",
-  "explanation": "Seven of Seven에서 라디오 진행자로.",
-  "source": "https://keroro.fandom.com/wiki/Saburo",
-  "options": [
-   "세븐 오브 세븐",
-   "건담",
-   "러키스타",
-   "에반게리온"
-  ],
-  "answerIndex": 0,
-  "id": 230
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "사빈(사부로)이 163~190화 동안 몇 번 나왔을까요?",
-  "explanation": "163~190화 완전 결장.",
-  "source": "https://keroro.fandom.com/wiki/Saburo",
-  "options": [
-   "3번",
-   "한 번도 안 나옴",
-   "10번",
-   "매화"
-  ],
-  "answerIndex": 1,
-  "id": 231
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "홍미나(아키)가 편집하는 잡지는?",
-  "explanation": "Editor of Shonen Alpha.",
-  "source": "https://keroro.fandom.com/wiki/Aki_Hinata",
-  "options": [
-   "월간 선데이",
-   "소년 알파",
-   "코로코로",
-   "소년 점프"
-  ],
-  "answerIndex": 1,
-  "id": 234
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "폴 스미스와 친근한 라이벌 관계인 소대원은?",
-  "explanation": "Giroro - Rival.",
-  "source": "https://keroro.fandom.com/wiki/Paul_Moriyama",
-  "options": [
-   "케로로",
-   "타마마",
-   "쿠루루",
-   "기로로"
-  ],
-  "answerIndex": 3,
-  "id": 236
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "easy",
-  "question": "한국 투니버스판에서 지구를 부르는 이름은?",
-  "explanation": "한국판은 지구를 '퍼렁별'이라 불러요.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
-  "options": [
-   "페코별",
-   "케론별",
-   "퍼렁별",
-   "초록별"
-  ],
-  "answerIndex": 2,
-  "id": 237
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "케로로의 생일은?",
-  "explanation": "케로로 생일 12월 9일.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "1월 1일",
-   "3월 21일",
-   "4월 3일",
-   "12월 9일"
-  ],
-  "answerIndex": 3,
-  "id": 238
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "기로로의 생일은?",
-  "explanation": "기로로 생일 3월 21일.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "7월 7일",
-   "12월 9일",
-   "5월 5일",
-   "3월 21일"
-  ],
-  "answerIndex": 3,
-  "id": 239
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "케로로의 나이는?",
-  "explanation": "10500살 이상.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "40살",
-   "10500살 이상",
-   "6000살",
-   "3000살"
-  ],
-  "answerIndex": 1,
-  "id": 240
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "케로로의 키는?",
-  "explanation": "55.5cm 5.555kg.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "55.5cm",
-   "70cm",
-   "30cm",
-   "1m"
-  ],
-  "answerIndex": 0,
-  "id": 241
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "hard",
-  "question": "작가 공인 케론인의 공통 키·몸무게는?",
-  "explanation": "케론인은 모두 55.5cm 5.555kg.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
-  "options": [
-   "55.5cm · 5.555kg",
-   "55cm · 5.5kg",
-   "60cm · 6kg",
-   "50cm · 5kg"
-  ],
-  "answerIndex": 0,
-  "id": 242
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "hard",
-  "question": "케론별의 위치는?",
-  "explanation": "두꺼비 성운 제58번 행성.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
-  "options": [
-   "올챙이 은하 7번 행성",
-   "두꺼비 성운 제58번 행성",
-   "M78 성운",
-   "개구리 성운 제1행성"
-  ],
-  "answerIndex": 1,
-  "id": 243
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "hard",
-  "question": "케론인 모자에 달린 심볼의 역할은?",
-  "explanation": "모자 심볼은 안티베리어.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
-  "options": [
-   "무기",
-   "통신기",
-   "안티베리어",
-   "장식"
-  ],
-  "answerIndex": 2,
-  "id": 244
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "hard",
-  "question": "만화 156화에서 밝혀진 케론인의 신기한 능력은?",
-  "explanation": "케론인이 불면 비눗방울이 안 터져요.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
-  "options": [
-   "하늘을 남",
-   "비눗방울이 터지지 않음",
-   "물 위를 걸음",
-   "투명해짐"
-  ],
-  "answerIndex": 1,
-  "id": 245
- },
- {
-  "topic": "행성·설정",
-  "difficulty": "medium",
-  "question": "케론인이 좋아하는 환경은?",
-  "explanation": "장마철 습도가 케론별 평균, 건조하면 전투력 저하.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
-  "options": [
-   "추운 곳",
-   "습한 곳",
-   "더운 사막",
-   "건조한 곳"
-  ],
-  "answerIndex": 1,
-  "id": 246
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "케로로 배에 있는 마크는?",
-  "explanation": "마크 노란 별(케론스타).",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "노란 별",
-   "빙글빙글",
-   "수리검",
-   "해골"
-  ],
-  "answerIndex": 0,
-  "id": 247
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "도로로의 마크는?",
-  "explanation": "도로로 마크 수리검.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "별",
-   "해골",
-   "와카바",
-   "수리검"
-  ],
-  "answerIndex": 3,
-  "id": 248
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "쿠루루의 마크는?",
-  "explanation": "마크 빙글빙글.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "해골",
-   "빙글빙글(소용돌이)",
-   "수리검",
-   "별"
-  ],
-  "answerIndex": 1,
-  "id": 249
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "타마마의 마크는?",
-  "explanation": "와카바 마크 좌우반전.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "별",
-   "하트",
-   "초보운전 와카바 마크 좌우반전",
-   "소용돌이"
-  ],
-  "answerIndex": 2,
-  "id": 250
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "가루루의 문양은?",
-  "explanation": "문양 늑대 머리.",
-  "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
-  "options": [
-   "별",
-   "늑대 머리",
-   "해골",
-   "독수리"
-  ],
-  "answerIndex": 1,
-  "id": 251
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로의 이명은?",
-  "explanation": "'전장의 붉은 악마'.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "퍼렁별 최종 방어 라인",
-   "케로몬의 악몽",
-   "전장의 붉은 악마",
-   "X-1 흡혈부대 암살자"
-  ],
-  "answerIndex": 2,
-  "id": 252
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "가루루의 별명은?",
-  "explanation": "'케로몬의 악몽'.",
-  "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
-  "options": [
-   "케로몬의 악몽",
-   "X-1 흡혈부대 암살자",
-   "전장의 붉은 악마",
-   "퍼렁별 최종 방어 라인"
-  ],
-  "answerIndex": 0,
-  "id": 253
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "강한별(나츠미)의 이명은?",
-  "explanation": "'퍼렁별 최종 방어 라인'.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "퍼렁별 최종 방어 라인",
-   "케론 킬러",
-   "강철 소녀",
-   "데빌 레이디"
-  ],
-  "answerIndex": 0,
-  "id": 254
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "도로로의 이명은?",
-  "explanation": "'X-1 흡혈부대 암살자'.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "케로몬의 악몽",
-   "전장의 붉은 악마",
-   "그림자 닌자",
-   "X-1 흡혈부대 암살자"
-  ],
-  "answerIndex": 3,
-  "id": 255
- },
- {
-  "topic": "성우",
-  "difficulty": "medium",
-  "question": "한국판 쿠루루 성우는?",
-  "explanation": "한국 성우 김장.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "강수진",
-   "양정화",
-   "시영준",
-   "김장"
-  ],
-  "answerIndex": 3,
-  "id": 256
- },
- {
-  "topic": "성우",
-  "difficulty": "medium",
-  "question": "한국판 도로로 성우는?",
-  "explanation": "한국 강수진.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "김장",
-   "강수진",
-   "신용우",
-   "정승욱"
-  ],
-  "answerIndex": 1,
-  "id": 257
- },
- {
-  "topic": "성우",
-  "difficulty": "medium",
-  "question": "한국판 타마마 성우는?",
-  "explanation": "한국 류점희.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "류점희",
-   "정미숙",
-   "이미자",
-   "이현진"
-  ],
-  "answerIndex": 0,
-  "id": 258
- },
- {
-  "topic": "성우",
-  "difficulty": "medium",
-  "question": "투니버스판 강한별(나츠미) 성우는?",
-  "explanation": "투니버스 정미숙, 카툰네트워크 정혜원.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "정혜원",
-   "이용신",
-   "이미자",
-   "정미숙"
-  ],
-  "answerIndex": 3,
-  "id": 259
- },
- {
-  "topic": "성우",
-  "difficulty": "medium",
-  "question": "투니버스판 강우주(후유키) 성우는?",
-  "explanation": "투니버스 이미자, 카툰네트워크 김율.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
-  "options": [
-   "류점희",
-   "김율",
-   "이현진",
-   "이미자"
-  ],
-  "answerIndex": 3,
-  "id": 260
- },
- {
-  "topic": "성우",
-  "difficulty": "hard",
-  "question": "카툰네트워크판 사빈(사부로) 성우는?",
-  "explanation": "투니버스 신용우, 카툰네트워크 최승훈.",
-  "source": "https://namu.wiki/w/%ED%98%B8%EC%A1%B0%20%EB%AC%B4%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "신용우",
-   "시영준",
-   "최승훈",
-   "김장"
-  ],
-  "answerIndex": 2,
-  "id": 261
- },
- {
-  "topic": "성우",
-  "difficulty": "hard",
-  "question": "리메이크판 케로로 일본 성우는?",
-  "explanation": "구판 와타나베 쿠미코, 리메이크 코이치 마코토.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "카와카미 토모코",
-   "와타나베 쿠미코",
-   "코이치 마코토",
-   "사이토 치와"
-  ],
-  "answerIndex": 2,
-  "id": 262
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "케로로의 MBTI는?",
-  "explanation": "케로로 ENTP.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "INFP",
-   "ENTP",
-   "ISTJ",
-   "ESTJ"
-  ],
-  "answerIndex": 1,
-  "id": 263
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "기로로의 MBTI는?",
-  "explanation": "기로로 ESTJ.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "ESTJ",
-   "ENTP",
-   "ISTP",
-   "ESFP"
-  ],
-  "answerIndex": 0,
-  "id": 264
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "타마마의 MBTI는?",
-  "explanation": "타마마 ESFP.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "ENTP",
-   "INTJ",
-   "ISTJ",
-   "ESFP"
-  ],
-  "answerIndex": 3,
-  "id": 265
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "쿠루루의 MBTI는?",
-  "explanation": "쿠루루 ISTP.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "ESTJ",
-   "ISTP",
-   "ISFJ",
-   "ENFP"
-  ],
-  "answerIndex": 1,
-  "id": 266
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "도로로의 MBTI는?",
-  "explanation": "도로로 ISTJ.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "ESFP",
-   "ISTP",
-   "ISTJ",
-   "ENTP"
-  ],
-  "answerIndex": 2,
-  "id": 267
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "한국판 케로로의 말투 어미는?",
-  "explanation": "일본 であります, 한국 ~입니다.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "~예용",
-   "~게로",
-   "~입니다",
-   "~롱"
-  ],
-  "answerIndex": 2,
-  "id": 268
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "한국판 타마마의 말버릇은?",
-  "explanation": "말버릇 ~예용.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "~롱",
-   "~다제",
-   "~입니다",
-   "~예용"
-  ],
-  "answerIndex": 3,
-  "id": 269
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "투니버스판 쿠루루의 어미는?",
-  "explanation": "투니버스 어미 '~롱'.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "~입니다",
-   "~예용",
-   "~롱",
-   "~냥"
-  ],
-  "answerIndex": 2,
-  "id": 270
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "타마마라는 이름의 유래는?",
-  "explanation": "おたまじゃくし에서.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "구슬",
-   "달걀",
-   "탬버린",
-   "올챙이(오타마자쿠시)"
-  ],
-  "answerIndex": 3,
-  "id": 273
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "타마마 방귀 구린내 수치는? (평균 9900)",
-  "explanation": "방귀 50000 구린내.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "9900",
-   "100000",
-   "5000",
-   "50000"
-  ],
-  "answerIndex": 3,
-  "id": 274
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "쿠루루가 쓰고 있는 것은?",
-  "explanation": "뱅뱅이 안경+헤드폰.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "뱅뱅이 안경과 헤드폰",
-   "가면과 망토",
-   "고글과 마스크",
-   "선글라스와 모자"
-  ],
-  "answerIndex": 0,
-  "id": 275
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "쿠루루의 혈액형은?",
-  "explanation": "AB형.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "AB형",
-   "B형",
-   "O형",
-   "A형"
-  ],
-  "answerIndex": 0,
-  "id": 276
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "기로로의 좌우명은?",
-  "explanation": "좌우명 대함거포주의.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "대함거포주의",
-   "즐겁게 살자",
-   "건프라 만세",
-   "평화제일"
-  ],
-  "answerIndex": 0,
-  "id": 277
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "기로로는 무엇이 없으면 전투력이 급감할까요?",
-  "explanation": "벨트가 없으면 전투력 급감.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "총",
-   "헬멧",
-   "모자",
-   "벨트"
-  ],
-  "answerIndex": 3,
-  "id": 278
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "케로로 소대가 동물 옷을 입었을 때, 토끼 옷을 입은 기로로를 부르는 별칭은?",
-  "explanation": "토끼 옷을 입은 기로로를 '토끼 기로로'(일본판 우사기로/ウサギロ)라고 불러요.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "강아지 케로로",
-   "토끼 기로로",
-   "학 쿠루루",
-   "반달곰 도로로"
-  ],
-  "answerIndex": 1,
-  "id": 279
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "케로로 소대가 동물 옷을 입었을 때, 귀가 처진 강아지 옷을 입은 케로로를 부르는 별칭은?",
-  "explanation": "귀가 처진 강아지 옷을 입은 케로로를 '강아지 케로로'(일본판 이누케로/イヌケロ)라고 불러요.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "토끼 기로로",
-   "고양이 타마마",
-   "강아지 케로로",
-   "학 쿠루루"
-  ],
-  "answerIndex": 2,
-  "id": 280
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "케로로 소대가 동물 옷을 입을 때, 쿠루루가 입는 옷은?",
-  "explanation": "쿠루루는 학 옷을 입어요. 머리 위로 학의 목이 솟아 있어요.",
-  "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
-  "options": [
-   "너구리",
-   "개",
-   "토끼",
-   "학"
-  ],
-  "answerIndex": 3,
-  "id": 281
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "애니에서 케로로가 우승한 대회는?",
-  "explanation": "가사 명인, 우주 고구마 찹쌀떡 대회 우승.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "우주 고구마 찹쌀떡 대회",
-   "우주 수영대회",
-   "건프라 콘테스트",
-   "케론 사격대회"
-  ],
-  "answerIndex": 0,
-  "id": 282
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "3기 15화에서 케로로가 만든 카레의 향신료 종류 수는?",
-  "explanation": "65,535종 향신료 카레.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "100종",
-   "65,535종",
-   "9,999종",
-   "1,000종"
-  ],
-  "answerIndex": 1,
-  "id": 283
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "케로로가 강한별(나츠미)을 이긴 종목이 아닌 것은?",
-  "explanation": "골프·탁구·수영에서 이겼어요.",
-  "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "탁구",
-   "달리기",
-   "수영",
-   "골프"
-  ],
-  "answerIndex": 1,
-  "id": 284
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "3기 46화에서 기로로가 될 뻔한 것은?",
-  "explanation": "통보가 1개월 전 것이라 무효.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "메가톤별 소대장",
-   "가루루 소대원",
-   "우주 경찰",
-   "케론군 대령"
-  ],
-  "answerIndex": 0,
-  "id": 285
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "케로로 소대 중 가장 마지막에 등장한 대원은?",
-  "explanation": "구 애니 13화, 원작 7권.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "쿠루루",
-   "타마마",
-   "기로로",
-   "도로로"
-  ],
-  "answerIndex": 3,
-  "id": 286
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "원작에서 도로로가 첫 등장한 권은?",
-  "explanation": "원작 7권.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "10권",
-   "1권",
-   "3권",
-   "7권"
-  ],
-  "answerIndex": 3,
-  "id": 287
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "타마마는 몇 번째로 등장한 케론인?",
-  "explanation": "두 번째 등장 케론인.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "첫 번째",
-   "세 번째",
-   "두 번째",
-   "네 번째"
-  ],
-  "answerIndex": 2,
-  "id": 288
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "강우주(후유키)의 생일은?",
-  "explanation": "1992년 3월 28일, 12세.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
-  "options": [
-   "1993년 3월 21일",
-   "1990년 12월 2일",
-   "1992년 12월 9일",
-   "1992년 3월 28일"
-  ],
-  "answerIndex": 3,
-  "id": 289
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "강한별(나츠미)의 생일은?",
-  "explanation": "1990년 12월 2일, 14세.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "1992년 3월 28일",
-   "1990년 12월 2일",
-   "1991년 7월 7일",
-   "1990년 3월 21일"
-  ],
-  "answerIndex": 1,
-  "id": 290
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "medium",
-  "question": "강우주(후유키)의 말버릇은?",
-  "explanation": "\"중사! 우린 친구잖아!\"",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
-  "options": [
-   "끄끄끄",
-   "게로게로~",
-   "중사! 우린 친구잖아!",
-   "바보 개구리!"
-  ],
-  "answerIndex": 2,
-  "id": 291
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "운동을 못하는 강우주(후유키)가 유일하게 잘하는 운동은?",
-  "explanation": "볼링만 잘해요.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
-  "options": [
-   "축구",
-   "탁구",
-   "볼링",
-   "수영"
-  ],
-  "answerIndex": 2,
-  "id": 292
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "유바우(니시자와 바이오)가 공인한 강우주(후유키)의 직함은?",
-  "explanation": "'우주 외교관'.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
-  "options": [
-   "오컬트 박사",
-   "우주 탐정",
-   "우주 외교관",
-   "케론 대사"
-  ],
-  "answerIndex": 2,
-  "id": 293
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "강한별(나츠미)이 자신 있는 요리는?",
-  "explanation": "자신 있는 요리 스튜.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "스튜",
-   "오므라이스",
-   "카레",
-   "주먹밥"
-  ],
-  "answerIndex": 0,
-  "id": 294
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "강한별(나츠미)의 헤어스타일은?",
-  "explanation": "트윈테일.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "포니테일",
-   "땋은 머리",
-   "트윈테일",
-   "단발"
-  ],
-  "answerIndex": 2,
-  "id": 295
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "강한별(나츠미)이 싫어하는 것이 아닌 것은?",
-  "explanation": "군고구마는 좋아하는 것이에요.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "유령",
-   "군고구마",
-   "케로로",
-   "연체동물"
-  ],
-  "answerIndex": 1,
-  "id": 296
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "유나라(모모카)의 반은?",
-  "explanation": "원작 기준 킷쇼학원 중등부(투니버스: 미리내 중학교) 1학년 B반.",
-  "source": "https://namu.wiki/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EB%AA%A8%EB%AA%A8%EC%B9%B4",
-  "options": [
-   "3학년 C반",
-   "2학년 B반",
-   "1학년 A반",
-   "1학년 B반"
-  ],
-  "answerIndex": 3,
-  "id": 297
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "유나라네 저택 입구에서 건물까지 차로 걸리는 시간은?",
-  "explanation": "차로 15분.",
-  "source": "https://namu.wiki/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EB%AA%A8%EB%AA%A8%EC%B9%B4",
-  "options": [
-   "5분",
-   "1시간",
-   "1분",
-   "15분"
-  ],
-  "answerIndex": 3,
-  "id": 298
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "유나라(모모카) 이중인격은 누구에게서 유전됐을까요?",
-  "explanation": "나무위키: 이면의 유나라(이중인격)는 엄마에게서 유전됐어요.",
-  "source": "https://namu.wiki/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EB%AA%A8%EB%AA%A8%EC%B9%B4",
-  "options": [
-   "폴 스미스",
-   "할아버지",
-   "엄마",
-   "아빠"
-  ],
-  "answerIndex": 2,
-  "id": 299
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "medium",
-  "question": "앙골 모아의 나이는?",
-  "explanation": "앙골족 2000살.",
-  "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
-  "options": [
-   "20살",
-   "10500살",
-   "200살",
-   "2000살"
-  ],
-  "answerIndex": 3,
-  "id": 300
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "모아가 좋아하는 것은? (케로로 말고)",
-  "explanation": "좋아하는 것 케로로, 활단층.",
-  "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
-  "options": [
-   "건프라",
-   "활단층",
-   "고구마",
-   "카레"
-  ],
-  "answerIndex": 1,
-  "id": 301
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "medium",
-  "question": "모아의 무기 이름은?",
-  "explanation": "무기 루시퍼 스피어.",
-  "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
-  "options": [
-   "대파",
-   "케론볼",
-   "루시퍼 스피어",
-   "실체화 펜"
-  ],
-  "answerIndex": 2,
-  "id": 302
- },
- {
-  "topic": "TMI·비하인드",
-  "difficulty": "hard",
-  "question": "모아가 지구 파괴에 늦은 이유는?",
-  "explanation": "낮잠으로 5년 늦게 깼어요.",
-  "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
-  "options": [
-   "길을 잃어서",
-   "낮잠 때문에 5년 늦게 깸",
-   "케로로가 막아서",
-   "우주선 고장"
-  ],
-  "answerIndex": 1,
-  "id": 303
- },
- {
-  "topic": "능력·특징",
-  "difficulty": "hard",
-  "question": "모아가 퍼렁별을 파괴하는 데 걸리는 시간은?",
-  "explanation": "2분 만에 파괴 가능.",
-  "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
-  "options": [
-   "2초",
-   "2일",
-   "2시간",
-   "2분"
-  ],
-  "answerIndex": 3,
-  "id": 304
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "모아가 카피한 다해(아사미)의 한국명은?",
-  "explanation": "다해.",
-  "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
-  "options": [
-   "다해",
-   "나라",
-   "한별",
-   "설화"
-  ],
-  "answerIndex": 0,
-  "id": 305
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "사빈(사부로)이 쿠루루에게 받은 도구는?",
-  "explanation": "실체화 펜.",
-  "source": "https://namu.wiki/w/%ED%98%B8%EC%A1%B0%20%EB%AC%B4%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "루시퍼 스피어",
-   "실체화 펜",
-   "파워 리미터",
-   "케론볼"
-  ],
-  "answerIndex": 1,
-  "id": 306
- },
- {
-  "topic": "캐릭터",
-  "difficulty": "hard",
-  "question": "DJ 623의 라디오 프로그램 이름은?",
-  "explanation": "투니버스판 이름은 '623의 마이 라디오'(원판 オレラジオ/오레 라디오). 회차 제목 '623의 MY 라디오에 나올래? 입니다'(2기 28-A).",
-  "source": "https://namu.wiki/w/%ED%98%B8%EC%A1%B0%20%EB%AC%B4%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "퍼렁별 라디오",
-   "케로라디오",
-   "623나이트",
-   "623의 마이 라디오"
-  ],
-  "answerIndex": 3,
-  "id": 307
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "가루루 소대의 침략 등급은?",
-  "explanation": "침략등급 A.",
-  "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
-  "options": [
-   "C",
-   "A",
-   "B",
-   "S"
-  ],
-  "answerIndex": 1,
-  "id": 308
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "medium",
-  "question": "가루루의 병과는?",
-  "explanation": "중위, 저격수.",
-  "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
-  "options": [
-   "공병",
-   "통신병",
-   "저격수",
-   "간호병"
-  ],
-  "answerIndex": 2,
-  "id": 309
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "타마마의 병과는?",
-  "explanation": "이등병, 돌격병.",
-  "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
-  "options": [
-   "암살병",
-   "저격수",
-   "기동보병",
-   "돌격병"
-  ],
-  "answerIndex": 3,
-  "id": 310
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "기로로의 병과는?",
-  "explanation": "하사(오장), 기동보병.",
-  "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "작전참모",
-   "암살병",
-   "돌격병",
-   "기동보병"
-  ],
-  "answerIndex": 3,
-  "id": 311
- },
- {
-  "topic": "계급·소대",
-  "difficulty": "hard",
-  "question": "도로로의 병과는?",
-  "explanation": "병장, 암살병.",
-  "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "돌격병",
-   "저격수",
-   "기동보병",
-   "암살병"
-  ],
-  "answerIndex": 3,
-  "id": 312
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "원작 일본 단행본은 2025년 12월 기준 몇 권?",
-  "explanation": "일본 35권, 한국 30권.",
-  "source": "https://namu.wiki/w/%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "35권",
-   "20권",
-   "50권",
-   "30권"
-  ],
-  "answerIndex": 0,
-  "id": 313
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "한국 정식판 출판사는?",
-  "explanation": "한국 서울미디어코믹스.",
-  "source": "https://namu.wiki/w/%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "학산문화사",
-   "소년한국",
-   "대원씨아이",
-   "서울미디어코믹스"
-  ],
-  "answerIndex": 3,
-  "id": 314
- },
- {
-  "topic": "작품·방송",
-  "difficulty": "hard",
-  "question": "원작 만화에서 침공 시점은 몇 년?",
-  "explanation": "만화 1998년, 애니 2004년.",
-  "source": "https://namu.wiki/w/%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C",
-  "options": [
-   "2004년",
-   "2010년",
-   "1999년",
-   "1998년"
-  ],
-  "answerIndex": 3,
-  "id": 315
- },
- {
-  "topic": "관계",
-  "difficulty": "medium",
-  "question": "강한별(나츠미)이 좋아하는 것에 포함된 케론인은?",
-  "explanation": "좋아하는 것: 623, 기로로, 운동, 군고구마.",
-  "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
-  "options": [
-   "쿠루루",
-   "기로로",
-   "케로로",
-   "타마마"
-  ],
-  "answerIndex": 1,
-  "id": 316
- }
+  {
+    "topic": "계급·소대",
+    "difficulty": "easy",
+    "question": "케로로 소대의 대장은 누구일까요?",
+    "explanation": "케로로는 케로로 소대를 이끄는 대장이에요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "도로로",
+      "케로로",
+      "쿠루루",
+      "기로로"
+    ],
+    "answerIndex": 1,
+    "id": 1
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "easy",
+    "question": "케로로의 계급은?",
+    "explanation": "케로로 군조(軍曹) = 한국어 더빙명 '케로로 중사'.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "병장",
+      "하사",
+      "중사",
+      "상사"
+    ],
+    "answerIndex": 2,
+    "id": 2
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "easy",
+    "question": "타마마의 계급은?",
+    "explanation": "타마마 이등병은 케로로 소대의 막내예요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "이등병",
+      "병장",
+      "상병",
+      "하사"
+    ],
+    "answerIndex": 0,
+    "id": 3
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "easy",
+    "question": "기로로의 계급은?",
+    "explanation": "기로로 하사(ギロロ伍長).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "중위",
+      "상사",
+      "하사",
+      "중사"
+    ],
+    "answerIndex": 2,
+    "id": 4
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "쿠루루의 계급은?",
+    "explanation": "쿠루루 상사(クルル曹長). 원래 소령이었다가 강등됐어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "병장",
+      "중사",
+      "소령",
+      "상사"
+    ],
+    "answerIndex": 3,
+    "id": 5
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "도로로의 계급은?",
+    "explanation": "도로로 병장(ドロロ兵長).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "이등병",
+      "상병",
+      "하사",
+      "병장"
+    ],
+    "answerIndex": 3,
+    "id": 6
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "쿠루루의 원래 계급은 무엇이었을까요?",
+    "explanation": "케론군 일급 기밀을 해킹해 소령에서 상사로 강등됐어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "대위",
+      "소령",
+      "대령",
+      "중위"
+    ],
+    "answerIndex": 1,
+    "id": 7
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "케로로가 한때 진급했던 계급은?",
+    "explanation": "한때 대위로 진급해 케론스타와 케론볼을 받았지만 사고를 쳐 중사로 강등됐어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "중위",
+      "대령",
+      "소령",
+      "대위"
+    ],
+    "answerIndex": 3,
+    "id": 8
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "케로로 소대의 소대원은 모두 몇 명일까요?",
+    "explanation": "케론별은 다섯 명으로 구성된 케로로 소대를 지구에 파견했어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "3명",
+      "7명",
+      "30명",
+      "5명"
+    ],
+    "answerIndex": 3,
+    "id": 9
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "보통 소대는 30~40명인데 케로로 소대는 고작 몇 명?",
+    "explanation": "While most platoons contain thirty or forty soldiers, the Keroro Platoon only has a meager five.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "10명",
+      "5명",
+      "8명",
+      "12명"
+    ],
+    "answerIndex": 1,
+    "id": 10
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "가루루의 계급은?",
+    "explanation": "가루루 중위는 가루루 소대의 대장이에요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "대위",
+      "중위",
+      "소령",
+      "중사"
+    ],
+    "answerIndex": 1,
+    "id": 11
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "타루루의 계급은?",
+    "explanation": "타루루 상병(タルル上等兵).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "상병",
+      "병장",
+      "신병",
+      "이등병"
+    ],
+    "answerIndex": 0,
+    "id": 12
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "조루루의 계급은?",
+    "explanation": "조루루 병장(ゾルル兵長).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "하사",
+      "병장",
+      "신병",
+      "상병"
+    ],
+    "answerIndex": 1,
+    "id": 13
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "토로로의 계급은?",
+    "explanation": "토로로 신병(トロロ新兵).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "신병",
+      "상병",
+      "병장",
+      "이등병"
+    ],
+    "answerIndex": 0,
+    "id": 14
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "푸루루의 직책은?",
+    "explanation": "푸루루 간호장교(プルル看護長).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "통신병",
+      "정비병",
+      "작전참모",
+      "간호장교"
+    ],
+    "answerIndex": 3,
+    "id": 15
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "easy",
+    "question": "케로로 소대의 작전참모는 누구?",
+    "explanation": "쿠루루는 발명품을 만드는 소대의 작전참모예요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "쿠루루",
+      "도로로",
+      "타마마",
+      "기로로"
+    ],
+    "answerIndex": 0,
+    "id": 16
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "easy",
+    "question": "케로로 소대의 막내는?",
+    "explanation": "타마마 이등병이 막내예요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "기로로",
+      "도로로",
+      "쿠루루",
+      "타마마"
+    ],
+    "answerIndex": 3,
+    "id": 17
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "가루루 소대의 대장은?",
+    "explanation": "가루루 중위가 가루루 소대의 대장이에요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "타루루",
+      "가루루",
+      "조루루",
+      "토로로"
+    ],
+    "answerIndex": 1,
+    "id": 18
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "다음 중 가루루 소대원이 아닌 캐릭터는?",
+    "explanation": "가루루 소대: 가루루·타루루·조루루·토로로·푸루루.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "쿠루루",
+      "토로로",
+      "타루루",
+      "조루루"
+    ],
+    "answerIndex": 0,
+    "id": 19
+  },
+  {
+    "topic": "관계",
+    "difficulty": "easy",
+    "question": "가루루는 누구의 형일까요?",
+    "explanation": "가루루는 기로로의 형이에요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "케로로",
+      "기로로",
+      "도로로",
+      "쿠루루"
+    ],
+    "answerIndex": 1,
+    "id": 20
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "타루루가 '스승님'이라고 부르는 캐릭터는?",
+    "explanation": "타루루는 타마마의 후배로 그를 스승님이라 불러요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "기로로",
+      "케로로",
+      "타마마",
+      "가루루"
+    ],
+    "answerIndex": 2,
+    "id": 21
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "조루루가 지구에 온 진짜 목적은?",
+    "explanation": "침략이 아니라 도로로와 결투하기 위해서라고 해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "지구 침략",
+      "도로로와 결투하기 위해",
+      "기로로를 데려가려고",
+      "건프라 수집"
+    ],
+    "answerIndex": 1,
+    "id": 22
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "조루루는 어떤 몸을 가진 케론인일까요?",
+    "explanation": "케론군 의학 기술로 풀메탈 사이보그화됐어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "풀메탈 사이보그",
+      "투명 인간",
+      "거대 로봇",
+      "올챙이"
+    ],
+    "answerIndex": 0,
+    "id": 23
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "토로로가 늘 먹고 있는 것은?",
+    "explanation": "토로로는 늘 인스턴트 식품을 먹고 있어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "스타 후르츠",
+      "주먹밥",
+      "카레",
+      "인스턴트 식품"
+    ],
+    "answerIndex": 3,
+    "id": 24
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "토로로가 바이러스를 심어 폭주시킨 케로로 소대의 기상위성 이름은?",
+    "explanation": "케로로 소대의 기상위성 '깍쟁이'(모티브 쿠루루)에 바이러스를 심었어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "깍쟁이",
+      "칼라박스",
+      "네브라",
+      "케론스타"
+    ],
+    "answerIndex": 0,
+    "id": 25
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "타루루의 필살기는?",
+    "explanation": "두 눈에서 발사하는 빔, 타루루 제노사이드(EX·GX·DX).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "질투옥",
+      "타루루 제노사이드",
+      "타마마 임팩트",
+      "아마겟돈"
+    ],
+    "answerIndex": 1,
+    "id": 26
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "easy",
+    "question": "타마마의 주 필살기는?",
+    "explanation": "주 필살기는 타마마 임팩트, 질투가 심할 땐 질투옥.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "케론볼",
+      "아마겟돈",
+      "타마마 임팩트",
+      "제로사이드"
+    ],
+    "answerIndex": 2,
+    "id": 27
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "타마마가 질투심이 높을 때 쓰는 기술은?",
+    "explanation": "질투심이 조금 높을 때는 질투옥을 써요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "타마마 임팩트",
+      "질투옥",
+      "아마겟돈",
+      "케로로 빔"
+    ],
+    "answerIndex": 1,
+    "id": 28
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "타마마 임팩트는 어디에서 발사되는 에너지 빔일까요?",
+    "explanation": "a yellow energy beam from his mouth.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "손",
+      "입",
+      "배꼽",
+      "눈"
+    ],
+    "answerIndex": 1,
+    "id": 29
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "easy",
+    "question": "케로로가 푹 빠진 지구 문물은?",
+    "explanation": "건담 프라모델에 빠져 프라모델 방까지 만들었어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "야구",
+      "라면",
+      "게임기",
+      "건담 프라모델"
+    ],
+    "answerIndex": 3,
+    "id": 30
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "케로로가 좋아하는 과일은?",
+    "explanation": "좋아하는 과일은 스타 후르츠(카람볼라).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "스타 후르츠",
+      "수박",
+      "딸기",
+      "바나나"
+    ],
+    "answerIndex": 0,
+    "id": 31
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "쿠루루가 좋아하는 음식은?",
+    "explanation": "쿠루루는 카레를 좋아해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "카레",
+      "주먹밥",
+      "해삼",
+      "라면"
+    ],
+    "answerIndex": 0,
+    "id": 32
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "기로로가 싫어하는 음식은?",
+    "explanation": "기로로는 해삼을 싫어해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "당근",
+      "고구마",
+      "카레",
+      "해삼"
+    ],
+    "answerIndex": 3,
+    "id": 33
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "기로로가 어렸을 때 좋아했던 것은?",
+    "explanation": "어렸을 때 기차를 좋아했어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "공룡",
+      "기차",
+      "비행기",
+      "로봇"
+    ],
+    "answerIndex": 1,
+    "id": 34
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "쿠루루 특유의 웃음소리는?",
+    "explanation": "오른손으로 입가를 가리고 '끄끄끄~' 하고 웃어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "케로케로",
+      "끄끄끄",
+      "하하하",
+      "호호호"
+    ],
+    "answerIndex": 1,
+    "id": 35
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "기로로가 1위를 차지한 대회는?",
+    "explanation": "케론군 사격대회 1위 명사수예요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "케론군 사격대회",
+      "요리대회",
+      "어쌔신 대회",
+      "해킹대회"
+    ],
+    "answerIndex": 0,
+    "id": 36
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "도로로는 어쌔신 대회에서 몇 회 연속 우승했을까요?",
+    "explanation": "어쌔신 대회 7회 연속 우승.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "5회",
+      "7회",
+      "3회",
+      "10회"
+    ],
+    "answerIndex": 1,
+    "id": 37
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "도로로가 항상 입을 가리고 있는 이유는?",
+    "explanation": "우주 천식 때문에 항상 입을 가리고 있어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "얼굴 흉터",
+      "우주 천식 때문",
+      "부끄러워서",
+      "닌자 규칙"
+    ],
+    "answerIndex": 1,
+    "id": 38
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "도로로의 원래 이름은?",
+    "explanation": "권설화를 만난 뒤 제로로에서 도로로로 개명했어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "코로로",
+      "제로로",
+      "조루루",
+      "도로로로"
+    ],
+    "answerIndex": 1,
+    "id": 39
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "도로로는 어떤 부대 출신?",
+    "explanation": "케론군 최정예 특수부대 어쌔신 출신.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "작전참모부",
+      "포병부대",
+      "간호부대",
+      "최정예 특수부대 어쌔신"
+    ],
+    "answerIndex": 3,
+    "id": 41
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "케로로·기로로와 케론별에서 함께 지낸 소꿉친구가 아닌 것은?",
+    "explanation": "케로로, 기로로, 푸루루, 도로로는 소꿉친구였어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "푸루루",
+      "도로로",
+      "기로로",
+      "쿠루루"
+    ],
+    "answerIndex": 3,
+    "id": 42
+  },
+  {
+    "topic": "관계",
+    "difficulty": "easy",
+    "question": "도로로를 구출해 함께 사는 닌자 소녀는?",
+    "explanation": "닌자 마을에서 온 권설화가 도로로와 함께 살아요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "유나라",
+      "리사",
+      "강한별",
+      "권설화"
+    ],
+    "answerIndex": 3,
+    "id": 43
+  },
+  {
+    "topic": "관계",
+    "difficulty": "easy",
+    "question": "기로로가 반해버린 인물은?",
+    "explanation": "대파 하나로 함정을 다 피한 강한별에게 반했어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "권설화",
+      "푸루루",
+      "강한별",
+      "모아"
+    ],
+    "answerIndex": 2,
+    "id": 44
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "기로로가 강한별(나츠미)의 함정을 피할 때 강한별이 든 물건은?",
+    "explanation": "대파 하나로 함정을 다 피해버렸어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "프라이팬",
+      "대파",
+      "빗자루",
+      "우산"
+    ],
+    "answerIndex": 1,
+    "id": 45
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "쿠루루와 뜻이 통하는 친구는?",
+    "explanation": "사빈과는 뜻이 통하는 친구예요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "폴 스미스",
+      "우주탐정 556",
+      "사빈",
+      "강우주"
+    ],
+    "answerIndex": 2,
+    "id": 46
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "쿠루루의 약점인 캐릭터는?",
+    "explanation": "성격이 밝은 앙골 모아가 약점이에요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "앙골 모아",
+      "라비",
+      "기로로",
+      "강한별"
+    ],
+    "answerIndex": 0,
+    "id": 47
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "타마마가 질투하는 상대는?",
+    "explanation": "케로로를 아저씨라 부르며 따르는 모아를 질투해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "앙골 모아",
+      "푸루루",
+      "강한별",
+      "권설화"
+    ],
+    "answerIndex": 0,
+    "id": 48
+  },
+  {
+    "topic": "관계",
+    "difficulty": "easy",
+    "question": "앙골 모아가 케로로를 부르는 호칭은?",
+    "explanation": "모아는 케로로를 '아저씨'라고 불러요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "오빠",
+      "아저씨",
+      "대장님",
+      "선배"
+    ],
+    "answerIndex": 1,
+    "id": 49
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "앙골 모아는 누가 예언한 지구의 파괴자일까요?",
+    "explanation": "노스트라다무스가 예언한 지구의 파괴자.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "갈릴레이",
+      "아인슈타인",
+      "마야인",
+      "노스트라다무스"
+    ],
+    "answerIndex": 3,
+    "id": 50
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "앙골 모아의 주된 무기는?",
+    "explanation": "행성을 파괴하는 종족답게 주된 무기는 아마겟돈.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "대파",
+      "아마겟돈",
+      "케론볼",
+      "타마마 임팩트"
+    ],
+    "answerIndex": 1,
+    "id": 51
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "앙골 모아의 말버릇은?",
+    "explanation": "'말하자면 ○○○○' 식으로 사자성어를 붙여요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "'죄송해요' 남발",
+      "끝에 '케로' 붙이기",
+      "끝에 사자성어 붙이기",
+      "'끄끄끄' 웃기"
+    ],
+    "answerIndex": 2,
+    "id": 52
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "앙골 모아를 구별하는 방법은?",
+    "explanation": "별 모양이 있는 초록색 헤어 밴드를 하고 있어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "별 모양 초록색 헤어밴드",
+      "안경",
+      "노란 모자",
+      "빨간 리본"
+    ],
+    "answerIndex": 0,
+    "id": 53
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "앙골 모아가 카피한 여고생의 이름은?",
+    "explanation": "다해(아사미)라는 여고생 모습을 카피해서 다녀요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "강한별",
+      "권설화",
+      "유나라",
+      "다해"
+    ],
+    "answerIndex": 3,
+    "id": 54
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "앙골 모아의 종족은?",
+    "explanation": "행성을 파괴하고 다니는 앙골족 출신.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "케론인",
+      "닌자족",
+      "앙골족",
+      "다크존인"
+    ],
+    "answerIndex": 2,
+    "id": 55
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "easy",
+    "question": "일본 원작 '히나타 나츠미'의 투니버스 더빙 이름은?",
+    "explanation": "히나타 나츠미 = 강한별(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "강한별",
+      "유나라",
+      "권설화",
+      "강우주"
+    ],
+    "answerIndex": 0,
+    "id": 56
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "easy",
+    "question": "일본 원작 '히나타 후유키'의 투니버스 더빙 이름은?",
+    "explanation": "히나타 후유키 = 강우주(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "강우주",
+      "유바우",
+      "사빈",
+      "강한별"
+    ],
+    "answerIndex": 0,
+    "id": 57
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "일본 원작 '히나타 아키'(엄마)의 투니버스 더빙 이름은?",
+    "explanation": "히나타 아키 = 홍미나(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "강한별",
+      "홍미나",
+      "권설화",
+      "백수선"
+    ],
+    "answerIndex": 1,
+    "id": 58
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "easy",
+    "question": "일본 원작 '니시자와 모모카'의 투니버스 더빙 이름은?",
+    "explanation": "니시자와 모모카 = 유나라(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "유나라",
+      "리사",
+      "권설화",
+      "홍미나"
+    ],
+    "answerIndex": 0,
+    "id": 59
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "일본 원작 '아즈마야 코유키'의 투니버스 더빙 이름은?",
+    "explanation": "아즈마야 코유키 = 권설화(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "강한별",
+      "유나라",
+      "권설화",
+      "리사"
+    ],
+    "answerIndex": 2,
+    "id": 60
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "일본 원작 '호조 무츠미(사부로)'의 투니버스 더빙 이름은?",
+    "explanation": "호조 무츠미(구작 애니 사부로) = 사빈(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "폴 스미스",
+      "바우",
+      "사빈",
+      "우주"
+    ],
+    "answerIndex": 2,
+    "id": 61
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "일본 원작 '니시자와 바이오'(유나라 아빠)의 투니버스 더빙 이름은?",
+    "explanation": "니시자와 바이오 = 유바우(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "폴 스미스",
+      "유나라",
+      "유바우",
+      "사빈"
+    ],
+    "answerIndex": 2,
+    "id": 62
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "일본 원작 '니시자와 오오카'(유나라 엄마)의 투니버스 더빙 이름은?",
+    "explanation": "니시자와 오오카 = 백수선.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "유나라",
+      "백수선",
+      "홍미나",
+      "권설화"
+    ],
+    "answerIndex": 1,
+    "id": 63
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "일본 원작 집사 '폴 모리야마'의 투니버스 더빙 이름은?",
+    "explanation": "폴 모리야마 = 폴 스미스(투니버스).",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "폴 스미스",
+      "폴 존스",
+      "폴 킴",
+      "폴 리"
+    ],
+    "answerIndex": 0,
+    "id": 64
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "easy",
+    "question": "강한별(나츠미)은 중학교 몇 학년?",
+    "explanation": "강한별은 중학교 2학년.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "2학년",
+      "고1",
+      "3학년",
+      "1학년"
+    ],
+    "answerIndex": 0,
+    "id": 66
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "easy",
+    "question": "강우주(후유키)는 중학교 몇 학년?",
+    "explanation": "강우주는 중학교 1학년.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "초6",
+      "1학년",
+      "3학년",
+      "2학년"
+    ],
+    "answerIndex": 1,
+    "id": 67
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "홍미나(아키)의 직업은?",
+    "explanation": "홀로 만화잡지 편집자 일을 해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "경찰",
+      "간호사",
+      "만화잡지 편집자",
+      "DJ"
+    ],
+    "answerIndex": 2,
+    "id": 68
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "홍미나(아키)가 평소 타고 다니는 것은?",
+    "explanation": "평소 늘 오토바이를 타고 다녀요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "리무진",
+      "자전거",
+      "스쿠터 없이 도보",
+      "오토바이"
+    ],
+    "answerIndex": 3,
+    "id": 69
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "케로로가 홍미나(아키)를 부르는 호칭은?",
+    "explanation": "케로로가 부르는 호칭은 마님.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "장군님",
+      "마님",
+      "엄마",
+      "아주머니"
+    ],
+    "answerIndex": 1,
+    "id": 70
+  },
+  {
+    "topic": "관계",
+    "difficulty": "hard",
+    "question": "케로로 소대원들이 할머니(히나타 아키나)를 부르는 호칭은?",
+    "explanation": "소대원들이 부르는 호칭은 장군님.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "장군님",
+      "대장님",
+      "마님",
+      "할멈"
+    ],
+    "answerIndex": 0,
+    "id": 71
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "투니버스판에서 케로로가 강한별(나츠미)을 부르는 호칭은?",
+    "explanation": "일본판의 '도노(殿)'를 한국판에서는 '한별 아씨', '우주 도령'처럼 성별·지위에 따라 바꿔 불러요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "대장",
+      "누님",
+      "한별님",
+      "한별 아씨"
+    ],
+    "answerIndex": 3,
+    "id": 72
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "투니버스판에서 케로로가 강우주(후유키)를 부르는 호칭은?",
+    "explanation": "그를 '우주 도령'(투니버스)이라 불러요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "우주 군",
+      "친구",
+      "우주 도령",
+      "우주님"
+    ],
+    "answerIndex": 2,
+    "id": 73
+  },
+  {
+    "topic": "관계",
+    "difficulty": "easy",
+    "question": "강한별(나츠미)이 짝사랑하는 학교 선배는?",
+    "explanation": "같은 학교 선배 사빈을 짝사랑해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "폴 스미스",
+      "사빈",
+      "가루루",
+      "우주탐정 556"
+    ],
+    "answerIndex": 1,
+    "id": 74
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "사빈(사부로)의 비밀 정체인 DJ 이름은?",
+    "explanation": "사빈 = 유명 DJ 623. 강한별은 애니에서 이를 몰라요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "777",
+      "623",
+      "우주탐정 556",
+      "DJ 케로"
+    ],
+    "answerIndex": 1,
+    "id": 75
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "숫자 이름으로 불리는 자칭 우주탐정은?",
+    "explanation": "556은 자칭 우주탐정이에요. (투니버스판 본명은 '오오육', 원판 본명 '코고로')",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "623",
+      "556",
+      "폴 스미스",
+      "쿠루루"
+    ],
+    "answerIndex": 1,
+    "id": 76
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "우주탐정 556의 동생이자 조수는?",
+    "explanation": "동생 라비가 조수예요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "라비",
+      "모아",
+      "리사",
+      "푸루루"
+    ],
+    "answerIndex": 0,
+    "id": 77
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "라비가 입버릇처럼 남발하는 말은?",
+    "explanation": "'죄송해요'를 남발해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "말하자면",
+      "죄송해요",
+      "끄끄끄",
+      "게로"
+    ],
+    "answerIndex": 1,
+    "id": 78
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "리사(아리사)가 머리에 이고 다니는 어둠의 정령은?",
+    "explanation": "아버지격인 어둠의 정령 네브라.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "아마겟돈",
+      "케론볼",
+      "깍쟁이",
+      "네브라"
+    ],
+    "answerIndex": 3,
+    "id": 79
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "리사가 자칭하는 직업은?",
+    "explanation": "한국판 회차 제목 '리사의 어둠의 사냥꾼 할로윈 대소동'처럼 '어둠의 사냥꾼'(원판 다크 헌터)이라 자칭해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "우주탐정",
+      "닌자",
+      "DJ",
+      "어둠의 사냥꾼"
+    ],
+    "answerIndex": 3,
+    "id": 80
+  },
+  {
+    "topic": "관계",
+    "difficulty": "easy",
+    "question": "유나라(모모카)가 좋아하는 사람은?",
+    "explanation": "평범한 여자애로 대해준 강우주에게 반했어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "폴 스미스",
+      "강우주",
+      "사빈",
+      "케로로"
+    ],
+    "answerIndex": 1,
+    "id": 81
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "유바우(니시자와 바이오)가 따로 지내는 고성은 어느 나라에?",
+    "explanation": "유바우는 스코틀랜드의 고성에서 지내요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "스코틀랜드",
+      "영국 런던",
+      "프랑스",
+      "독일"
+    ],
+    "answerIndex": 0,
+    "id": 82
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "폴 스미스가 유바우(니시자와 바이오)에게 충성을 맹세한 계기는?",
+    "explanation": "격투대회에서 유바우에게 패배한 뒤 충성을 맹세했어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "격투대회에서 패배",
+      "같은 고향이라서",
+      "목숨을 구해줘서",
+      "돈을 빌려줘서"
+    ],
+    "answerIndex": 0,
+    "id": 83
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "권설화(코유키)가 철포환만큼 단단하게 만드는 것은?",
+    "explanation": "주먹밥을 철포환만큼 단단하게 만들어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "떡",
+      "만두",
+      "주먹밥",
+      "케이크"
+    ],
+    "answerIndex": 2,
+    "id": 85
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "easy",
+    "question": "케로로 소대의 고향 행성은?",
+    "explanation": "케론별에서 지구정복을 위해 파견됐어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "다크존",
+      "앙골별",
+      "케론별",
+      "퍼렁별"
+    ],
+    "answerIndex": 2,
+    "id": 86
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "medium",
+    "question": "케로로가 빼앗긴 궁극의 무기는?",
+    "explanation": "불시착 후 케론볼까지 빼앗겼어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "아마겟돈",
+      "케론볼",
+      "네브라",
+      "케론스타"
+    ],
+    "answerIndex": 1,
+    "id": 88
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "hard",
+    "question": "매우 엄선된 대장에게만 지급되는 징표는?",
+    "explanation": "위대한 대장의 징표 케론스타.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "케론볼",
+      "루시퍼 스피어",
+      "케론스타",
+      "와카바 마크"
+    ],
+    "answerIndex": 2,
+    "id": 89
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "케로로가 사실상 저지불가가 되는 환경은?",
+    "explanation": "습기 가득한 케론별과 비슷한 환경에선 전투모드로 회귀해요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "우주 공간",
+      "추운 겨울",
+      "건조한 사막",
+      "습기가 가득한 환경"
+    ],
+    "answerIndex": 3,
+    "id": 90
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "케로로의 몸 색깔은?",
+    "explanation": "He has a green body.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "빨간색",
+      "초록색",
+      "파란색",
+      "노란색"
+    ],
+    "answerIndex": 1,
+    "id": 91
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "케로로 모자의 별 색깔은?",
+    "explanation": "yellow headgear with a red star in the middle, symbolizing that he is a leader.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "초록색",
+      "빨간색",
+      "노란색",
+      "흰색"
+    ],
+    "answerIndex": 1,
+    "id": 92
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "쿠루루의 몸 색깔은?",
+    "explanation": "His body is yellow — 별명 'Yellow Devil'.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "빨간색",
+      "보라색",
+      "초록색",
+      "노란색"
+    ],
+    "answerIndex": 3,
+    "id": 93
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "기로로의 몸 색깔은?",
+    "explanation": "His body is dark red, 모자엔 해골.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "파란색",
+      "노란색",
+      "초록색",
+      "짙은 빨간색"
+    ],
+    "answerIndex": 3,
+    "id": 94
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "소대원 중 유일하게 배에 마크가 없는 캐릭터는?",
+    "explanation": "He is the only member of the platoon who doesn't wear a symbol on his belly.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "케로로",
+      "타마마",
+      "쿠루루",
+      "기로로"
+    ],
+    "answerIndex": 3,
+    "id": 95
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "기로로가 올챙이 때 배에 있던 마크는?",
+    "explanation": "when he was a tadpole, he had a skull symbol on his belly.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "해골",
+      "하트",
+      "나선",
+      "별"
+    ],
+    "answerIndex": 0,
+    "id": 96
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "타마마의 몸 색깔은?",
+    "explanation": "Tamama has a dark blue body.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "빨간색",
+      "초록색",
+      "짙은 파란색",
+      "노란색"
+    ],
+    "answerIndex": 2,
+    "id": 97
+  },
+  {
+    "topic": "작품·방송",
+    "difficulty": "medium",
+    "question": "1기 TV 애니메이션의 총 화수는?",
+    "explanation": "화수 358화.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "358화",
+      "205화",
+      "500화",
+      "103화"
+    ],
+    "answerIndex": 0,
+    "id": 107
+  },
+  {
+    "topic": "작품·방송",
+    "difficulty": "easy",
+    "question": "한국에서 처음 방영한 채널은?",
+    "explanation": "투니버스에서 2005년 9월 12일 방영 시작.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "재능TV",
+      "애니맥스",
+      "KBS 키즈",
+      "투니버스"
+    ],
+    "answerIndex": 3,
+    "id": 108
+  },
+  {
+    "topic": "작품·방송",
+    "difficulty": "hard",
+    "question": "투니버스 한국 첫 방영일은?",
+    "explanation": "2005년 9월 12일부터 방영.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "2005년 9월 12일",
+      "2004년 4월 3일",
+      "2006년 1월 1일",
+      "2005년 3월 26일"
+    ],
+    "answerIndex": 0,
+    "id": 109
+  },
+  {
+    "topic": "성우",
+    "difficulty": "medium",
+    "question": "한국판 케로로 성우는?",
+    "explanation": "양정화 : 케로로.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "이용신",
+      "양정화",
+      "정미숙",
+      "시영준"
+    ],
+    "answerIndex": 1,
+    "id": 126
+  },
+  {
+    "topic": "성우",
+    "difficulty": "hard",
+    "question": "한국판 기로로 성우는?",
+    "explanation": "시영준 : 기로로.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "양정화",
+      "신용우",
+      "시영준",
+      "강수진"
+    ],
+    "answerIndex": 2,
+    "id": 127
+  },
+  {
+    "topic": "성우",
+    "difficulty": "hard",
+    "question": "한국판 앙골 모아 성우(초기)는?",
+    "explanation": "이용신, 박지윤 : 앙골 모아.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "이미자",
+      "이용신",
+      "김보영",
+      "정미숙"
+    ],
+    "answerIndex": 1,
+    "id": 128
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "타마마가 지구 생활을 배운 집은?",
+    "explanation": "유나라네 집에서 배워서 모든 집이 대저택인 줄 알았어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "사빈의 집",
+      "권설화의 오두막",
+      "유나라네 집",
+      "우주네 집"
+    ],
+    "answerIndex": 2,
+    "id": 131
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "easy",
+    "question": "강우주·강한별 남매의 엄마가 케로로를 어떻게 여겼을까요?",
+    "explanation": "우주개구리 케로로를 귀여운 애완동물로 여기고 받아줬어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "손님",
+      "침략자",
+      "귀여운 애완동물",
+      "적"
+    ],
+    "answerIndex": 2,
+    "id": 132
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "푸루루가 '아주머니'라는 말에 트라우마가 생긴 이유는?",
+    "explanation": "인간 나이로 환산하면 마흔이 넘어요.",
+    "source": "https://ko.wikipedia.org/wiki/%EA%B0%9C%EA%B5%AC%EB%A6%AC_%EC%A4%91%EC%82%AC_%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "인간 나이로 마흔이 넘어서",
+      "원래 남자라서",
+      "키가 작아서",
+      "목소리가 낮아서"
+    ],
+    "answerIndex": 0,
+    "id": 133
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "케로로가 10년 동안 면도를 안 하면 생기는 것은?",
+    "explanation": "234화 B파트: 10년 뒤 하얀 수염이 자라요.",
+    "source": "https://keroro.fandom.com/wiki/Keroro",
+    "options": [
+      "대머리",
+      "초록 수염",
+      "뿔",
+      "하얀 수염"
+    ],
+    "answerIndex": 3,
+    "id": 135
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "2화에서 케로로가 보여준 특기는?",
+    "explanation": "완벽한 공 모양으로 말려 빠르게 굴러요(2화).",
+    "source": "https://keroro.fandom.com/wiki/Keroro",
+    "options": [
+      "분신술",
+      "순간이동",
+      "투명화",
+      "공처럼 몸을 말아 고속 이동"
+    ],
+    "answerIndex": 3,
+    "id": 145
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "기로로가 어릴 때부터 싫어하는 벌레는?",
+    "explanation": "어릴 때부터 바퀴벌레를 싫어해요(애니에선 'G').",
+    "source": "https://keroro.fandom.com/wiki/Giroro",
+    "options": [
+      "모기",
+      "파리",
+      "거미",
+      "바퀴벌레"
+    ],
+    "answerIndex": 3,
+    "id": 148
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "기로로가 잘 키우고 잘 굽는 작물은?",
+    "explanation": "고구마 농사 달인(131화).",
+    "source": "https://keroro.fandom.com/wiki/Giroro",
+    "options": [
+      "고구마",
+      "당근",
+      "감자",
+      "옥수수"
+    ],
+    "answerIndex": 0,
+    "id": 150
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "기로로 아프로 머리의 색은?",
+    "explanation": "기로로의 아프로는 금발이에요.",
+    "source": "https://keroro.fandom.com/wiki/Giroro",
+    "options": [
+      "빨간색",
+      "금발",
+      "갈색",
+      "검은색"
+    ],
+    "answerIndex": 1,
+    "id": 155
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "10년 뒤의 타마마에게 남아 있는 것은?",
+    "explanation": "234화 B: 10년 뒤에도 꼬리가 남아 있어요.",
+    "source": "https://keroro.fandom.com/wiki/Tamama",
+    "options": [
+      "뿔",
+      "꼬리",
+      "올챙이 얼굴 없음",
+      "날개"
+    ],
+    "answerIndex": 1,
+    "id": 158
+  },
+  {
+    "topic": "관계",
+    "difficulty": "hard",
+    "question": "카라라가 처음 반한 케로로 소대원은?",
+    "explanation": "Tamama is the first member Karara falls in love with.",
+    "source": "https://keroro.fandom.com/wiki/Tamama",
+    "options": [
+      "타마마",
+      "케로로",
+      "기로로",
+      "쿠루루"
+    ],
+    "answerIndex": 0,
+    "id": 161
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "쿠루루가 카레 말고 관심을 보인 음식은?",
+    "explanation": "Salmon에도 관심을 보여요.",
+    "source": "https://keroro.fandom.com/wiki/Kururu",
+    "options": [
+      "고구마",
+      "낫토",
+      "해삼",
+      "연어"
+    ],
+    "answerIndex": 3,
+    "id": 164
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "쿠루루가 연주할 수 있는 악기는?",
+    "explanation": "He can play the recorder.",
+    "source": "https://keroro.fandom.com/wiki/Kururu",
+    "options": [
+      "리코더",
+      "기타",
+      "피아노",
+      "드럼"
+    ],
+    "answerIndex": 0,
+    "id": 165
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "쿠루루가 즐겨 듣는 노래는?",
+    "explanation": "The Idol Master 노래와 CD를 갖고 있어요.",
+    "source": "https://keroro.fandom.com/wiki/Kururu",
+    "options": [
+      "건담 OST",
+      "트로트",
+      "아이돌마스터",
+      "록"
+    ],
+    "answerIndex": 2,
+    "id": 167
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "도로로라는 닌자 이름이 참고했을 수 있는 작품의 작가는?",
+    "explanation": "데즈카 오사무의 1960년대 작품 '도로로'.",
+    "source": "https://keroro.fandom.com/wiki/Dororo",
+    "options": [
+      "오다 에이치로",
+      "토리야마 아키라",
+      "후지코 F 후지오",
+      "데즈카 오사무"
+    ],
+    "answerIndex": 3,
+    "id": 171
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "medium",
+    "question": "도로로가 즐겨 마시는 것으로 자주 그려지는 음료는?",
+    "explanation": "무릎 꿇고 녹차를 마시는 모습이 자주 나와요.",
+    "source": "https://keroro.fandom.com/wiki/Dororo",
+    "options": [
+      "녹차",
+      "커피",
+      "우유",
+      "콜라"
+    ],
+    "answerIndex": 0,
+    "id": 173
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "애니에서 강우주(후유키)가 케론볼을 보관하는 곳은?",
+    "explanation": "강우주는 케론볼을 서랍에 보관해요.",
+    "source": "https://keroro.fandom.com/wiki/Fuyuki_Hinata",
+    "options": [
+      "냉장고",
+      "정원",
+      "서랍",
+      "금고"
+    ],
+    "answerIndex": 2,
+    "id": 177
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "medium",
+    "question": "강우주(후유키)가 밤늦게까지 하는 게임기는?",
+    "explanation": "Nintendo DS.",
+    "source": "https://keroro.fandom.com/wiki/Fuyuki_Hinata",
+    "options": [
+      "닌텐도 DS",
+      "PSP",
+      "플레이스테이션",
+      "게임보이"
+    ],
+    "answerIndex": 0,
+    "id": 180
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "medium",
+    "question": "유나라(모모카)와 강우주(후유키)가 둘이서만 활동하는 미리내 중학교(킷쇼학원) 동아리는?",
+    "explanation": "오컬트 동아리(원작 만화에서는 만화부). 투니버스판 학교 이름은 미리내 중학교.",
+    "source": "https://keroro.fandom.com/wiki/Momoka_Nishizawa",
+    "options": [
+      "만화부",
+      "축구부",
+      "방송부",
+      "오컬트 동아리"
+    ],
+    "answerIndex": 3,
+    "id": 185
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "유나라(모모카)가 유창하게 하는 언어가 아닌 것은?",
+    "explanation": "일본어·프랑스어·영어.",
+    "source": "https://keroro.fandom.com/wiki/Momoka_Nishizawa",
+    "options": [
+      "일본어",
+      "프랑스어",
+      "영어",
+      "중국어"
+    ],
+    "answerIndex": 3,
+    "id": 188
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "어린 가루루가 차고 있던, 훗날 기로로가 물려받은 것은?",
+    "explanation": "가문의 가보 같은 벨트를 기로로가 물려받아요.",
+    "source": "https://keroro.fandom.com/wiki/Garuru",
+    "options": [
+      "벨트",
+      "총",
+      "모자",
+      "헤드폰"
+    ],
+    "answerIndex": 0,
+    "id": 194
+  },
+  {
+    "topic": "악당·적",
+    "difficulty": "medium",
+    "question": "케론인의 숙적으로 불리는 코브라 모습의 종족은?",
+    "explanation": "바이퍼는 케론인의 숙적인 코브라 모습의 종족이에요.",
+    "source": "https://keroro.fandom.com/wiki/Viper",
+    "options": [
+      "앙골족",
+      "슈라라 군단",
+      "바이퍼",
+      "네브라"
+    ],
+    "answerIndex": 2,
+    "id": 196
+  },
+  {
+    "topic": "무기·아이템",
+    "difficulty": "medium",
+    "question": "케론볼은 원래 누구에게 지급되는 무기일까요?",
+    "explanation": "설계도는 일급비밀, 소대장에게 지급돼요.",
+    "source": "https://keroro.fandom.com/wiki/Kero_Ball",
+    "options": [
+      "간호장교",
+      "작전참모",
+      "각 소대의 대장",
+      "모든 병사"
+    ],
+    "answerIndex": 2,
+    "id": 204
+  },
+  {
+    "topic": "무기·아이템",
+    "difficulty": "medium",
+    "question": "케론볼 꼭대기 안테나 끝 모양은?",
+    "explanation": "antenna with a red circular tip.",
+    "source": "https://keroro.fandom.com/wiki/Kero_Ball",
+    "options": [
+      "해골",
+      "하트",
+      "빨간 동그라미",
+      "노란 별"
+    ],
+    "answerIndex": 2,
+    "id": 205
+  },
+  {
+    "topic": "악당·적",
+    "difficulty": "hard",
+    "question": "슈라라 군단은 대장 포함 몇 명?",
+    "explanation": "슈라라 + 부하 9명.",
+    "source": "https://en.wikipedia.org/wiki/List_of_Sgt._Frog_characters",
+    "options": [
+      "5명",
+      "12명",
+      "10명",
+      "7명"
+    ],
+    "answerIndex": 2,
+    "id": 210
+  },
+  {
+    "topic": "극장판",
+    "difficulty": "hard",
+    "question": "키루루 이마의 X 마크 색은?",
+    "explanation": "이마 초록 X, 배 빨간 X.",
+    "source": "https://keroro.fandom.com/wiki/Kiruru",
+    "options": [
+      "노란색",
+      "초록색",
+      "파란색",
+      "빨간색"
+    ],
+    "answerIndex": 1,
+    "id": 212
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "애니에서 리사의 정체는?",
+    "explanation": "species: Doll (anime).",
+    "source": "https://keroro.fandom.com/wiki/Alisa_Southerncross",
+    "options": [
+      "유령",
+      "뱀파이어",
+      "케론인",
+      "인형"
+    ],
+    "answerIndex": 3,
+    "id": 215
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "푸루루가 차를 자주 마시는 이유는?",
+    "explanation": "차가 젊어 보이게 한다는 소문.",
+    "source": "https://keroro.fandom.com/wiki/Pururu",
+    "options": [
+      "도로로 따라해서",
+      "카페인 중독",
+      "젊어 보인다는 소문 때문",
+      "약이라서"
+    ],
+    "answerIndex": 2,
+    "id": 217
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "어린 시절 푸루루 모자에 달려 있던 것은?",
+    "explanation": "cap was flat and had a flower on it.",
+    "source": "https://keroro.fandom.com/wiki/Pururu",
+    "options": [
+      "리본",
+      "별",
+      "꽃",
+      "해골"
+    ],
+    "answerIndex": 2,
+    "id": 218
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "토로로의 몸 색은?",
+    "explanation": "salmon-colored tadpole.",
+    "source": "https://keroro.fandom.com/wiki/Tororo",
+    "options": [
+      "보라색",
+      "초록색",
+      "연어색(살구색)",
+      "노란색"
+    ],
+    "answerIndex": 2,
+    "id": 220
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "토로로의 웃음소리는?",
+    "explanation": "쿠루루와 비슷한 계통의 '푸푸푸~' 웃음이에요.",
+    "source": "https://keroro.fandom.com/wiki/Tororo",
+    "options": [
+      "가라가라",
+      "끄끄끄",
+      "하하하",
+      "푸푸푸"
+    ],
+    "answerIndex": 3,
+    "id": 221
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "토로로의 '눈'의 정체는?",
+    "explanation": "103화에서 안경이 깨져요.",
+    "source": "https://keroro.fandom.com/wiki/Tororo",
+    "options": [
+      "안경",
+      "렌즈 카메라",
+      "진짜 눈",
+      "고글형 로봇"
+    ],
+    "answerIndex": 0,
+    "id": 222
+  },
+  {
+    "topic": "관계",
+    "difficulty": "hard",
+    "question": "어린 시절 조루루가 친구가 되려 했던 케론인은?",
+    "explanation": "그 순간 제로로는 케로로와 친구가 됐어요.",
+    "source": "https://keroro.fandom.com/wiki/Zoruru",
+    "options": [
+      "케로로",
+      "쿠루루",
+      "제로로(도로로)",
+      "기로로"
+    ],
+    "answerIndex": 2,
+    "id": 223
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "조루루와 도로로가 함께 속했던 암살 부대는?",
+    "explanation": "도로로는 흡혈부대 X-1에 배속되어 그곳에서 조루루를 만났어요.",
+    "source": "https://keroro.fandom.com/wiki/Zoruru",
+    "options": [
+      "가루루 소대",
+      "슈라라 군단",
+      "케로로 소대",
+      "흡혈부대 X-1"
+    ],
+    "answerIndex": 3,
+    "id": 224
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "조루루가 도로로와 정식 대결한 애니 화수는?",
+    "explanation": "만화 17권, 애니 336화.",
+    "source": "https://keroro.fandom.com/wiki/Zoruru",
+    "options": [
+      "130화",
+      "336화",
+      "296화",
+      "103화"
+    ],
+    "answerIndex": 1,
+    "id": 225
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "타루루 제노사이드 빔의 색은?",
+    "explanation": "light blue beams from his eyes.",
+    "source": "https://keroro.fandom.com/wiki/Taruru",
+    "options": [
+      "빨간색",
+      "보라색",
+      "하늘색",
+      "노란색"
+    ],
+    "answerIndex": 2,
+    "id": 226
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "권설화(코유키)가 처음 피자를 먹은 화는?",
+    "explanation": "episode 317.",
+    "source": "https://keroro.fandom.com/wiki/Koyuki_Azumaya",
+    "options": [
+      "100화",
+      "200화",
+      "317화",
+      "1화"
+    ],
+    "answerIndex": 2,
+    "id": 229
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "사빈(사부로)이 처음 TV에 나온 작품은?",
+    "explanation": "Seven of Seven에서 라디오 진행자로.",
+    "source": "https://keroro.fandom.com/wiki/Saburo",
+    "options": [
+      "세븐 오브 세븐",
+      "건담",
+      "러키스타",
+      "에반게리온"
+    ],
+    "answerIndex": 0,
+    "id": 230
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "폴 스미스와 친근한 라이벌 관계인 소대원은?",
+    "explanation": "Giroro - Rival.",
+    "source": "https://keroro.fandom.com/wiki/Paul_Moriyama",
+    "options": [
+      "케로로",
+      "타마마",
+      "쿠루루",
+      "기로로"
+    ],
+    "answerIndex": 3,
+    "id": 236
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "easy",
+    "question": "한국 투니버스판에서 지구를 부르는 이름은?",
+    "explanation": "한국판은 지구를 '퍼렁별'이라 불러요.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
+    "options": [
+      "페코별",
+      "케론별",
+      "퍼렁별",
+      "초록별"
+    ],
+    "answerIndex": 2,
+    "id": 237
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "hard",
+    "question": "케론별의 위치는?",
+    "explanation": "두꺼비 성운 제58번 행성.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
+    "options": [
+      "올챙이 은하 7번 행성",
+      "두꺼비 성운 제58번 행성",
+      "M78 성운",
+      "개구리 성운 제1행성"
+    ],
+    "answerIndex": 1,
+    "id": 243
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "hard",
+    "question": "케론인 모자에 달린 심볼의 역할은?",
+    "explanation": "모자 심볼은 안티베리어.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
+    "options": [
+      "무기",
+      "통신기",
+      "안티베리어",
+      "장식"
+    ],
+    "answerIndex": 2,
+    "id": 244
+  },
+  {
+    "topic": "행성·설정",
+    "difficulty": "medium",
+    "question": "케론인이 좋아하는 환경은?",
+    "explanation": "장마철 습도가 케론별 평균, 건조하면 전투력 저하.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%A0%EC%9D%B8",
+    "options": [
+      "추운 곳",
+      "습한 곳",
+      "더운 사막",
+      "건조한 곳"
+    ],
+    "answerIndex": 1,
+    "id": 246
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "케로로 배에 있는 마크는?",
+    "explanation": "마크 노란 별(케론스타).",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "노란 별",
+      "빙글빙글",
+      "수리검",
+      "해골"
+    ],
+    "answerIndex": 0,
+    "id": 247
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "도로로의 마크는?",
+    "explanation": "도로로 마크 수리검.",
+    "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "별",
+      "해골",
+      "와카바",
+      "수리검"
+    ],
+    "answerIndex": 3,
+    "id": 248
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "쿠루루의 마크는?",
+    "explanation": "마크 빙글빙글.",
+    "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
+    "options": [
+      "해골",
+      "빙글빙글(소용돌이)",
+      "수리검",
+      "별"
+    ],
+    "answerIndex": 1,
+    "id": 249
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "타마마의 마크는?",
+    "explanation": "와카바 마크 좌우반전.",
+    "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
+    "options": [
+      "별",
+      "하트",
+      "초보운전 와카바 마크 좌우반전",
+      "소용돌이"
+    ],
+    "answerIndex": 2,
+    "id": 250
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "가루루의 문양은?",
+    "explanation": "문양 늑대 머리.",
+    "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
+    "options": [
+      "별",
+      "늑대 머리",
+      "해골",
+      "독수리"
+    ],
+    "answerIndex": 1,
+    "id": 251
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "가루루의 별명은?",
+    "explanation": "'케로몬의 악몽'.",
+    "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
+    "options": [
+      "케로몬의 악몽",
+      "X-1 흡혈부대 암살자",
+      "전장의 붉은 악마",
+      "퍼렁별 최종 방어 라인"
+    ],
+    "answerIndex": 0,
+    "id": 253
+  },
+  {
+    "topic": "성우",
+    "difficulty": "medium",
+    "question": "한국판 쿠루루 성우는?",
+    "explanation": "한국 성우 김장.",
+    "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
+    "options": [
+      "강수진",
+      "양정화",
+      "시영준",
+      "김장"
+    ],
+    "answerIndex": 3,
+    "id": 256
+  },
+  {
+    "topic": "성우",
+    "difficulty": "medium",
+    "question": "한국판 도로로 성우는?",
+    "explanation": "한국 강수진.",
+    "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "김장",
+      "강수진",
+      "신용우",
+      "정승욱"
+    ],
+    "answerIndex": 1,
+    "id": 257
+  },
+  {
+    "topic": "성우",
+    "difficulty": "medium",
+    "question": "한국판 타마마 성우는?",
+    "explanation": "한국 류점희.",
+    "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
+    "options": [
+      "류점희",
+      "정미숙",
+      "이미자",
+      "이현진"
+    ],
+    "answerIndex": 0,
+    "id": 258
+  },
+  {
+    "topic": "성우",
+    "difficulty": "medium",
+    "question": "투니버스판 강한별(나츠미) 성우는?",
+    "explanation": "투니버스 정미숙, 카툰네트워크 정혜원.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "정혜원",
+      "이용신",
+      "이미자",
+      "정미숙"
+    ],
+    "answerIndex": 3,
+    "id": 259
+  },
+  {
+    "topic": "성우",
+    "difficulty": "medium",
+    "question": "투니버스판 강우주(후유키) 성우는?",
+    "explanation": "투니버스 이미자, 카툰네트워크 김율.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
+    "options": [
+      "류점희",
+      "김율",
+      "이현진",
+      "이미자"
+    ],
+    "answerIndex": 3,
+    "id": 260
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "한국판 케로로의 말투 어미는?",
+    "explanation": "일본 であります, 한국 ~입니다.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "~예용",
+      "~게로",
+      "~입니다",
+      "~롱"
+    ],
+    "answerIndex": 2,
+    "id": 268
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "한국판 타마마의 말버릇은?",
+    "explanation": "말버릇 ~예용.",
+    "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
+    "options": [
+      "~롱",
+      "~다제",
+      "~입니다",
+      "~예용"
+    ],
+    "answerIndex": 3,
+    "id": 269
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "투니버스판 쿠루루의 어미는?",
+    "explanation": "투니버스 어미 '~롱'.",
+    "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
+    "options": [
+      "~입니다",
+      "~예용",
+      "~롱",
+      "~냥"
+    ],
+    "answerIndex": 2,
+    "id": 270
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "타마마라는 이름의 유래는?",
+    "explanation": "おたまじゃくし에서.",
+    "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
+    "options": [
+      "구슬",
+      "달걀",
+      "탬버린",
+      "올챙이(오타마자쿠시)"
+    ],
+    "answerIndex": 3,
+    "id": 273
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "쿠루루가 쓰고 있는 것은?",
+    "explanation": "뱅뱅이 안경+헤드폰.",
+    "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
+    "options": [
+      "뱅뱅이 안경과 헤드폰",
+      "가면과 망토",
+      "고글과 마스크",
+      "선글라스와 모자"
+    ],
+    "answerIndex": 0,
+    "id": 275
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "기로로의 좌우명은?",
+    "explanation": "좌우명 대함거포주의.",
+    "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "대함거포주의",
+      "즐겁게 살자",
+      "건프라 만세",
+      "평화제일"
+    ],
+    "answerIndex": 0,
+    "id": 277
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "기로로는 무엇이 없으면 전투력이 급감할까요?",
+    "explanation": "벨트가 없으면 전투력 급감.",
+    "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "총",
+      "헬멧",
+      "모자",
+      "벨트"
+    ],
+    "answerIndex": 3,
+    "id": 278
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "케로로 소대가 동물 옷을 입었을 때, 토끼 옷을 입은 기로로를 부르는 별칭은?",
+    "explanation": "토끼 옷을 입은 기로로를 '토끼 기로로'(일본판 우사기로/ウサギロ)라고 불러요.",
+    "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "강아지 케로로",
+      "토끼 기로로",
+      "학 쿠루루",
+      "반달곰 도로로"
+    ],
+    "answerIndex": 1,
+    "id": 279
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "케로로 소대가 동물 옷을 입었을 때, 귀가 처진 강아지 옷을 입은 케로로를 부르는 별칭은?",
+    "explanation": "귀가 처진 강아지 옷을 입은 케로로를 '강아지 케로로'(일본판 이누케로/イヌケロ)라고 불러요.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "토끼 기로로",
+      "고양이 타마마",
+      "강아지 케로로",
+      "학 쿠루루"
+    ],
+    "answerIndex": 2,
+    "id": 280
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "케로로 소대가 동물 옷을 입을 때, 쿠루루가 입는 옷은?",
+    "explanation": "쿠루루는 학 옷을 입어요. 머리 위로 학의 목이 솟아 있어요.",
+    "source": "https://namu.wiki/w/%EC%BF%A0%EB%A3%A8%EB%A3%A8(%EA%B0%9C%EA%B5%AC%EB%A6%AC%20%EC%A4%91%EC%82%AC%20%EC%BC%80%EB%A1%9C%EB%A1%9C)",
+    "options": [
+      "너구리",
+      "개",
+      "토끼",
+      "학"
+    ],
+    "answerIndex": 3,
+    "id": 281
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "애니에서 케로로가 우승한 대회는?",
+    "explanation": "가사 명인, 우주 고구마 찹쌀떡 대회 우승.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "우주 고구마 찹쌀떡 대회",
+      "우주 수영대회",
+      "건프라 콘테스트",
+      "케론 사격대회"
+    ],
+    "answerIndex": 0,
+    "id": 282
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "케로로가 강한별(나츠미)을 이긴 종목이 아닌 것은?",
+    "explanation": "골프·탁구·수영에서 이겼어요.",
+    "source": "https://namu.wiki/w/%EC%BC%80%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "탁구",
+      "달리기",
+      "수영",
+      "골프"
+    ],
+    "answerIndex": 1,
+    "id": 284
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "케로로 소대 중 가장 마지막에 등장한 대원은?",
+    "explanation": "구 애니 13화, 원작 7권.",
+    "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "쿠루루",
+      "타마마",
+      "기로로",
+      "도로로"
+    ],
+    "answerIndex": 3,
+    "id": 286
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "타마마는 몇 번째로 등장한 케론인?",
+    "explanation": "두 번째 등장 케론인.",
+    "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
+    "options": [
+      "첫 번째",
+      "세 번째",
+      "두 번째",
+      "네 번째"
+    ],
+    "answerIndex": 2,
+    "id": 288
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "medium",
+    "question": "강우주(후유키)의 말버릇은?",
+    "explanation": "\"중사! 우린 친구잖아!\"",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
+    "options": [
+      "끄끄끄",
+      "게로게로~",
+      "중사! 우린 친구잖아!",
+      "바보 개구리!"
+    ],
+    "answerIndex": 2,
+    "id": 291
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "운동을 못하는 강우주(후유키)가 유일하게 잘하는 운동은?",
+    "explanation": "볼링만 잘해요.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
+    "options": [
+      "축구",
+      "탁구",
+      "볼링",
+      "수영"
+    ],
+    "answerIndex": 2,
+    "id": 292
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "유바우(니시자와 바이오)가 공인한 강우주(후유키)의 직함은?",
+    "explanation": "'우주 외교관'.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%ED%9B%84%EC%9C%A0%ED%82%A4",
+    "options": [
+      "오컬트 박사",
+      "우주 탐정",
+      "우주 외교관",
+      "케론 대사"
+    ],
+    "answerIndex": 2,
+    "id": 293
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "강한별(나츠미)이 자신 있는 요리는?",
+    "explanation": "자신 있는 요리 스튜.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "스튜",
+      "오므라이스",
+      "카레",
+      "주먹밥"
+    ],
+    "answerIndex": 0,
+    "id": 294
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "강한별(나츠미)의 헤어스타일은?",
+    "explanation": "트윈테일.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "포니테일",
+      "땋은 머리",
+      "트윈테일",
+      "단발"
+    ],
+    "answerIndex": 2,
+    "id": 295
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "강한별(나츠미)이 싫어하는 것이 아닌 것은?",
+    "explanation": "군고구마는 좋아하는 것이에요.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "유령",
+      "군고구마",
+      "케로로",
+      "연체동물"
+    ],
+    "answerIndex": 1,
+    "id": 296
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "유나라(모모카)의 반은?",
+    "explanation": "원작 기준 킷쇼학원 중등부(투니버스: 미리내 중학교) 1학년 B반.",
+    "source": "https://namu.wiki/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EB%AA%A8%EB%AA%A8%EC%B9%B4",
+    "options": [
+      "3학년 C반",
+      "2학년 B반",
+      "1학년 A반",
+      "1학년 B반"
+    ],
+    "answerIndex": 3,
+    "id": 297
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "유나라네 저택 입구에서 건물까지 차로 걸리는 시간은?",
+    "explanation": "차로 15분.",
+    "source": "https://namu.wiki/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EB%AA%A8%EB%AA%A8%EC%B9%B4",
+    "options": [
+      "5분",
+      "1시간",
+      "1분",
+      "15분"
+    ],
+    "answerIndex": 3,
+    "id": 298
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "유나라(모모카) 이중인격은 누구에게서 유전됐을까요?",
+    "explanation": "나무위키: 이면의 유나라(이중인격)는 엄마에게서 유전됐어요.",
+    "source": "https://namu.wiki/w/%EB%8B%88%EC%8B%9C%EC%9E%90%EC%99%80%20%EB%AA%A8%EB%AA%A8%EC%B9%B4",
+    "options": [
+      "폴 스미스",
+      "할아버지",
+      "엄마",
+      "아빠"
+    ],
+    "answerIndex": 2,
+    "id": 299
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "모아가 좋아하는 것은? (케로로 말고)",
+    "explanation": "좋아하는 것 케로로, 활단층.",
+    "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
+    "options": [
+      "건프라",
+      "활단층",
+      "고구마",
+      "카레"
+    ],
+    "answerIndex": 1,
+    "id": 301
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "medium",
+    "question": "모아의 무기 이름은?",
+    "explanation": "무기 루시퍼 스피어.",
+    "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
+    "options": [
+      "대파",
+      "케론볼",
+      "루시퍼 스피어",
+      "실체화 펜"
+    ],
+    "answerIndex": 2,
+    "id": 302
+  },
+  {
+    "topic": "TMI·비하인드",
+    "difficulty": "hard",
+    "question": "모아가 지구 파괴에 늦은 이유는?",
+    "explanation": "낮잠으로 5년 늦게 깼어요.",
+    "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
+    "options": [
+      "길을 잃어서",
+      "낮잠 때문에 5년 늦게 깸",
+      "케로로가 막아서",
+      "우주선 고장"
+    ],
+    "answerIndex": 1,
+    "id": 303
+  },
+  {
+    "topic": "능력·특징",
+    "difficulty": "hard",
+    "question": "모아가 퍼렁별을 파괴하는 데 걸리는 시간은?",
+    "explanation": "2분 만에 파괴 가능.",
+    "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
+    "options": [
+      "2초",
+      "2일",
+      "2시간",
+      "2분"
+    ],
+    "answerIndex": 3,
+    "id": 304
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "모아가 카피한 다해(아사미)의 한국명은?",
+    "explanation": "다해.",
+    "source": "https://namu.wiki/w/%EC%95%99%EA%B3%A8%20%EB%AA%A8%EC%95%84",
+    "options": [
+      "다해",
+      "나라",
+      "한별",
+      "설화"
+    ],
+    "answerIndex": 0,
+    "id": 305
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "사빈(사부로)이 쿠루루에게 받은 도구는?",
+    "explanation": "실체화 펜.",
+    "source": "https://namu.wiki/w/%ED%98%B8%EC%A1%B0%20%EB%AC%B4%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "루시퍼 스피어",
+      "실체화 펜",
+      "파워 리미터",
+      "케론볼"
+    ],
+    "answerIndex": 1,
+    "id": 306
+  },
+  {
+    "topic": "캐릭터",
+    "difficulty": "hard",
+    "question": "DJ 623의 라디오 프로그램 이름은?",
+    "explanation": "투니버스판 이름은 '623의 마이 라디오'(원판 オレラジオ/오레 라디오). 회차 제목 '623의 MY 라디오에 나올래? 입니다'(2기 28-A).",
+    "source": "https://namu.wiki/w/%ED%98%B8%EC%A1%B0%20%EB%AC%B4%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "퍼렁별 라디오",
+      "케로라디오",
+      "623나이트",
+      "623의 마이 라디오"
+    ],
+    "answerIndex": 3,
+    "id": 307
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "가루루 소대의 침략 등급은?",
+    "explanation": "침략등급 A.",
+    "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "S"
+    ],
+    "answerIndex": 1,
+    "id": 308
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "medium",
+    "question": "가루루의 병과는?",
+    "explanation": "중위, 저격수.",
+    "source": "https://namu.wiki/w/%EA%B0%80%EB%A3%A8%EB%A3%A8",
+    "options": [
+      "공병",
+      "통신병",
+      "저격수",
+      "간호병"
+    ],
+    "answerIndex": 2,
+    "id": 309
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "타마마의 병과는?",
+    "explanation": "이등병, 돌격병.",
+    "source": "https://namu.wiki/w/%ED%83%80%EB%A7%88%EB%A7%88",
+    "options": [
+      "암살병",
+      "저격수",
+      "기동보병",
+      "돌격병"
+    ],
+    "answerIndex": 3,
+    "id": 310
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "기로로의 병과는?",
+    "explanation": "하사(오장), 기동보병.",
+    "source": "https://namu.wiki/w/%EA%B8%B0%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "작전참모",
+      "암살병",
+      "돌격병",
+      "기동보병"
+    ],
+    "answerIndex": 3,
+    "id": 311
+  },
+  {
+    "topic": "계급·소대",
+    "difficulty": "hard",
+    "question": "도로로의 병과는?",
+    "explanation": "병장, 암살병.",
+    "source": "https://namu.wiki/w/%EB%8F%84%EB%A1%9C%EB%A1%9C",
+    "options": [
+      "돌격병",
+      "저격수",
+      "기동보병",
+      "암살병"
+    ],
+    "answerIndex": 3,
+    "id": 312
+  },
+  {
+    "topic": "관계",
+    "difficulty": "medium",
+    "question": "강한별(나츠미)이 좋아하는 것에 포함된 케론인은?",
+    "explanation": "좋아하는 것: 623, 기로로, 운동, 군고구마.",
+    "source": "https://namu.wiki/w/%ED%9E%88%EB%82%98%ED%83%80%20%EB%82%98%EC%B8%A0%EB%AF%B8",
+    "options": [
+      "쿠루루",
+      "기로로",
+      "케로로",
+      "타마마"
+    ],
+    "answerIndex": 1,
+    "id": 316
+  }
 ]
